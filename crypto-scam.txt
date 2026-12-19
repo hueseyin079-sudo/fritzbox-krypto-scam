@@ -1,7 +1,7 @@
 [Adblock Plus]
 ! Title: Krypto-Scam (MetaMask + ScamSniffer)
-! Updated: 2026-12-18 13:20 UTC
-! Entries: 446269
+! Updated: 2026-12-19 12:44 UTC
+! Entries: 446256
 ! Sources: MetaMask eth-phishing-detect (DBAD), ScamSniffer scam-database (GPL-3.0)
 ||0-213008-google.ph^
 ||0-73-fr-66.vercel.app^
@@ -368,6 +368,7 @@
 ||08h33mbut.top^
 ||08jjd4rw.motorcycles^
 ||090310-crypto.com^
+||091283-crypto.com^
 ||091865-crypto.com^
 ||091920-trezor.com^
 ||092375coinbase.com^
@@ -513,7 +514,6 @@
 ||0gfoundations.pages.dev^
 ||0gfoundatlon.clalmdash.xyz^
 ||0gfoundatlon.network^
-||0gfoundatlon.panelhq.xyz^
 ||0glabs.app-networks.com^
 ||0glabs.app-request.com^
 ||0glabs.app-senc.com^
@@ -927,6 +927,8 @@
 ||0xblacksun.com^
 ||0xblocklayer.com^
 ||0xblockwire.com^
+||0xblockwire.org^
+||0xblockwire.xyz^
 ||0xbooga.world^
 ||0xboost.finance^
 ||0xboxs.top^
@@ -5436,6 +5438,7 @@
 ||192-stonkbroker-clutchmarkets.pages.dev^
 ||19203910-coinbase.com^
 ||192054-crypto.com^
+||192221-ledger.com^
 ||192311robinhood.com^
 ||192384coinbase.com^
 ||192389t-coinbase.com^
@@ -5583,6 +5586,7 @@
 ||19p9nrws.yachts^
 ||19tm.xyz^
 ||1a3d-67ae-colnbase-listings.pages.dev^
+||1a5a-4522-coinbase-listing-evm.pages.dev^
 ||1aa1uf.cc^
 ||1ab6-coinbase-listing-677f.pages.dev^
 ||1abe-67ae-colnbase-listings.pages.dev^
@@ -5968,7 +5972,6 @@
 ||1inch.appssmart-procedure.cc^
 ||1inch.appv2.io^
 ||1inch.art^
-||1inch.asia^
 ||1inch.at^
 ||1inch.blog^
 ||1inch.bushcraftingjourney.com^
@@ -6059,6 +6062,7 @@
 ||1inch.sa.com^
 ||1inch.sbs^
 ||1inch.scripttest.lol^
+||1inch.si^
 ||1inch.space^
 ||1inch.st^
 ||1inch.sushi-bar.cfd^
@@ -6174,7 +6178,6 @@
 ||1inchmainnetwork11.atoms.world^
 ||1inchnatwork.net^
 ||1inchnetwallet.atoms.world^
-||1inchnetwallet.mgx.world^
 ||1inchnetwork-connect.com^
 ||1inchnetwork-swap.com^
 ||1inchnetwork-web.com^
@@ -8251,6 +8254,7 @@
 ||240-kinetiqgov.pages.dev^
 ||240-reallocate-flare.pages.dev^
 ||2405-482c-coinbase-listing.pages.dev^
+||240c-4522-coinbase-listing-evm.pages.dev^
 ||240rabhz.boats^
 ||240tdu.top^
 ||241-allowlist-ascendlaunch.pages.dev^
@@ -8938,7 +8942,6 @@
 ||271-lists-okxvotes.pages.dev^
 ||271-reallocate-flare.pages.dev^
 ||271112coinbase.com^
-||271437943103258069784186.gpt8437378.workers.dev^
 ||2717.com.au^
 ||2718.team^
 ||272-allowlist-ascendlaunch.pages.dev^
@@ -10736,6 +10739,7 @@
 ||330-curvefi.pages.dev^
 ||330-lists-okxvotes.pages.dev^
 ||330-reallocate-flare.pages.dev^
+||3309-4522-coinbase-listing-evm.pages.dev^
 ||331-curvefi.pages.dev^
 ||331-lists-okxvotes.pages.dev^
 ||331-reallocate-flare.pages.dev^
@@ -11105,6 +11109,7 @@
 ||3518.team^
 ||351864-crypto.com^
 ||351968-crypto.com^
+||352-allowlist-ascendlaunch.pages.dev^
 ||352-curvefi.pages.dev^
 ||352-lists-okxvotes.pages.dev^
 ||352-reallocate-flare.pages.dev^
@@ -11810,6 +11815,7 @@
 ||394843-coinjar.com^
 ||394857.com^
 ||39489-binance.com^
+||3949042-binance.com^
 ||3949302-trezor.io^
 ||394932-trezor.io^
 ||395-curvefi.pages.dev^
@@ -11823,6 +11829,7 @@
 ||395839kraken.com^
 ||395862-binance.com^
 ||395912-ledger.com^
+||39593053-coinbase.com^
 ||396-curvefi.pages.dev^
 ||396-reallocate-flare.pages.dev^
 ||396067830-points-bonus-firelightfi.pages.dev^
@@ -12687,6 +12694,7 @@
 ||409284-uphold.com^
 ||409383kraken.com^
 ||40bq.pro^
+||40c7-4522-coinbase-listing-evm.pages.dev^
 ||40cqs8t4.boats^
 ||40eth.com^
 ||40f7-482c-coinbase-listing.pages.dev^
@@ -13446,6 +13454,7 @@
 ||46-vote-ponsfamily.pages.dev^
 ||46-votes-zamahub.pages.dev^
 ||460-reallocate-flare.pages.dev^
+||4600-4522-coinbase-listing-evm.pages.dev^
 ||460726-binance.com^
 ||460c-4c29-5133-c0inbase-list.pages.dev^
 ||460yahoo.com.ph^
@@ -13828,6 +13837,7 @@
 ||490310-crypto.com^
 ||490318-crypto.com^
 ||4903210.com^
+||4906-4522-coinbase-listing-evm.pages.dev^
 ||491-reallocate-flare.pages.dev^
 ||4910-kraken.com^
 ||4910-ledger.com^
@@ -13940,6 +13950,7 @@
 ||4bd7-482c-coinbase-listing.pages.dev^
 ||4be3.pro^
 ||4be9-4522-coinbase-listing-evm.pages.dev^
+||4bf7-4522-coinbase-listing-evm.pages.dev^
 ||4bh2kudodx1n9mg.boats^
 ||4bi3ljzw.motorcycles^
 ||4bih7qg.cc^
@@ -13948,9 +13959,11 @@
 ||4burn.netlify.app^
 ||4c26-67ae-colnbase-listings.pages.dev^
 ||4c2795fe6c8tokensync83549.importer247-file.cloud^
+||4c37-4522-coinbase-listing-evm.pages.dev^
 ||4c4b-67ae-colnbase-listings.pages.dev^
 ||4c8v.top^
 ||4ca1-b873-coinbase-listing-evm.pages.dev^
+||4cae-4522-coinbase-listing-evm.pages.dev^
 ||4cast.pages.dev^
 ||4catamoto-quest.com^
 ||4catamoto.com^
@@ -15325,6 +15338,7 @@
 ||566380.cn^
 ||566382.cn^
 ||566387.cn^
+||5667-4522-coinbase-listing-evm.pages.dev^
 ||566788.cn^
 ||567-reallocate-flare.pages.dev^
 ||5672738c.rewards-babydoge.pages.dev^
@@ -15552,7 +15566,6 @@
 ||585-reallocate-flare.pages.dev^
 ||58527-binance.com^
 ||5856-482c-coinbase-listing.pages.dev^
-||58574kraken.com^
 ||585823-independentreserve.com^
 ||586-reallocate-flare.pages.dev^
 ||58623coinbase.com^
@@ -17464,6 +17477,7 @@
 ||6c8jmyena4xi736.christmas^
 ||6c9a-coinbase-listing-677f.pages.dev^
 ||6cdd7619-3bc3-4143-9bc9-533e89276d5d.solvprotocol.cam^
+||6cf3-4522-coinbase-listing-evm.pages.dev^
 ||6chickenpop9.com^
 ||6cjpcu.com^
 ||6core.team^
@@ -17486,6 +17500,7 @@
 ||6dy1i.cc^
 ||6dynvx9e.cyou^
 ||6e02o33u.motorcycles^
+||6e22-4522-coinbase-listing-evm.pages.dev^
 ||6e25-19ea-coinbase-listing-solana.pages.dev^
 ||6e75-67ae-colnbase-listings.pages.dev^
 ||6e77-67ae-colnbase-listings.pages.dev^
@@ -18198,6 +18213,7 @@
 ||731d-4522-coinbase-listing-evm.pages.dev^
 ||732329coinbase.com^
 ||732341-crypto.com^
+||732463-crypto.com^
 ||7324w.info^
 ||732543-crypto.com^
 ||732673-crypto.com^
@@ -18385,6 +18401,8 @@
 ||755205-crypto.com^
 ||756318-crypto.com^
 ||756d-4c29-5133-c0inbase-list.pages.dev^
+||757304-crypto.com^
+||757305-crypto.com^
 ||7577okx.com^
 ||758203-crypto.com^
 ||758343coinbase.com^
@@ -18444,6 +18462,7 @@
 ||762086-binance.com^
 ||762154-strike.me^
 ||7625.team^
+||7627-4522-coinbase-listing-evm.pages.dev^
 ||762904-crypto.com^
 ||762ab162a853.remixsolidity.com^
 ||763209-crypto.com^
@@ -18764,6 +18783,7 @@
 ||7boxtoken.network^
 ||7bxaxg.cc^
 ||7c24-7cca-coinbase-listing-solana.pages.dev^
+||7c2b-4522-coinbase-listing-evm.pages.dev^
 ||7c34-482c-coinbase-listing.pages.dev^
 ||7c42-4c29-5133-c0inbase-list.pages.dev^
 ||7c66-482c-coinbase-listing.pages.dev^
@@ -18813,8 +18833,10 @@
 ||7exy445.beer^
 ||7f13-6e59-coinbase-listing-evm.pages.dev^
 ||7f138a09169b250e9dcb378140907378.netlify.app^
+||7f2f-4522-coinbase-listing-evm.pages.dev^
 ||7f50h59g.yachts^
 ||7f69-4c29-5133-c0inbase-list.pages.dev^
+||7fc6-4522-coinbase-listing-evm.pages.dev^
 ||7fdinus3.yachts^
 ||7fo-gala-games.com^
 ||7fqxgx.pro^
@@ -19250,6 +19272,7 @@
 ||809201-trezor.com^
 ||809213-crypto.com^
 ||809c-0dbb-coinbase-listing-solana.pages.dev^
+||80ae-4522-coinbase-listing-evm.pages.dev^
 ||80ba-b360-coinbase-listing-solana.pages.dev^
 ||80c0-482c-coinbase-listing.pages.dev^
 ||80k8.pro^
@@ -19868,6 +19891,7 @@
 ||87217-gmail.com^
 ||8723-482c-coinbase-listing.pages.dev^
 ||872362-crypto.com^
+||8725-4522-coinbase-listing-evm.pages.dev^
 ||872718coinbase.com^
 ||872911-coinbase.com^
 ||873025coinbase.com^
@@ -19906,6 +19930,7 @@
 ||875434-robinhood.com^
 ||87576-robinhood.com^
 ||87590-s82jaj2-92h24sc00k2h3674sj401d-p0rx2981.pages.dev^
+||875912gemini.com^
 ||875981-gmail.com^
 ||87621-live.com^
 ||876231-coinbase.com^
@@ -20011,6 +20036,7 @@
 ||885752-binance.com^
 ||885752coinbase.com^
 ||885752kraken.com^
+||885754-kucoin.com^
 ||885755kraken.com^
 ||885758.app^
 ||885788.app^
@@ -20652,6 +20678,7 @@
 ||900810-kraken.com^
 ||900green.com^
 ||90122-microsoft.com^
+||901283-crypto.com^
 ||9015-4c29-5133-c0inbase-list.pages.dev^
 ||901923coinbase.com^
 ||9019coinbase.com^
@@ -20663,6 +20690,7 @@
 ||902641-crypto.com^
 ||902991coinbase.com^
 ||902c-4c29-5133-c0inbase-list.pages.dev^
+||903094-crypto.com^
 ||903451-coinbase.com^
 ||903451-ticket.com^
 ||903901coinbase.com^
@@ -20679,6 +20707,7 @@
 ||907310-yahoo.com^
 ||907432-ledger.com^
 ||907584coinbase.com^
+||9077-4522-coinbase-listing-evm.pages.dev^
 ||907a-4c29-5133-c0inbase-list.pages.dev^
 ||908233-icloud.com^
 ||908347-coinbase.com^
@@ -21004,6 +21033,7 @@
 ||938444-coinbase.com^
 ||938467-gemini.com^
 ||938469kraken.com^
+||93849204-ledger.com^
 ||938513-binance.com^
 ||938572-crypto.com^
 ||93873-euiy.pages.dev^
@@ -21107,6 +21137,7 @@
 ||95-view-kinetiq.pages.dev^
 ||950284-crypto.com^
 ||950310-crypto.com^
+||95110-kraken.com^
 ||951273-binance.com^
 ||95167-crypto.com^
 ||951835-binance.com^
@@ -21127,6 +21158,7 @@
 ||956473coinbase.com^
 ||956882coinbase.com^
 ||9569988.vip^
+||956htx.com^
 ||957348coinbase.com^
 ||958320-crypto.com^
 ||95835-robinhood.com^
@@ -21137,6 +21169,7 @@
 ||958642google.com^
 ||959122-ledger.com^
 ||95921-kraken.com^
+||95929348-coinspot.com^
 ||959b-6d1a-coinbase-listing-solana.pages.dev^
 ||959bqh.fun^
 ||95b1-4522-coinbase-listing-evm.pages.dev^
@@ -21277,6 +21310,7 @@
 ||979y6zn.pro^
 ||97a8-5260-colnbase-listings.pages.dev^
 ||97b0-6d1a-coinbase-listing-solana.pages.dev^
+||97d1-4522-coinbase-listing-evm.pages.dev^
 ||97dsno.pro^
 ||97ee1.ralind.at^
 ||97ee1.tailoper.at^
@@ -21335,6 +21369,7 @@
 ||9808-482c-coinbase-listing.pages.dev^
 ||9810.app^
 ||981248binance.com^
+||981273-crypto.com^
 ||981373-crypto.com^
 ||981390coinbase.com^
 ||981392-crypto.com^
@@ -21348,6 +21383,7 @@
 ||9823.app^
 ||982346-coinbase.com^
 ||98237-coinbase.com^
+||982374-crypto.com^
 ||982374-ledger.com^
 ||982379-crypto.com^
 ||9824.app^
@@ -21460,6 +21496,7 @@
 ||990871coinbase.com^
 ||991048-crypto.com^
 ||991258-uphold.com^
+||991283-crypto.com^
 ||99132.cloud^
 ||9915.us^
 ||991820-crypto.com^
@@ -21583,6 +21620,7 @@
 ||9c23-6d1a-coinbase-listing-solana.pages.dev^
 ||9c2f-4c29-5133-c0inbase-list.pages.dev^
 ||9c77-coinbase-listing-677f.pages.dev^
+||9c98-4522-coinbase-listing-evm.pages.dev^
 ||9caramel.info^
 ||9cb0-colnbase-listings-4f65.pages.dev^
 ||9cc6-coinbase-listing-evm.pages.dev^
@@ -21624,6 +21662,7 @@
 ||9evb.pro^
 ||9ey1u.pro^
 ||9f54-fa8e-5133-c0inbase-list.pages.dev^
+||9f6c-4522-coinbase-listing-evm.pages.dev^
 ||9f89-482c-coinbase-listing.pages.dev^
 ||9fb6-colnbase-listings-4f65.pages.dev^
 ||9ff1-adca-coinbase-listing-solana.pages.dev^
@@ -21938,6 +21977,7 @@
 ||a749-fa8e-5133-c0inbase-list.pages.dev^
 ||a754-212e-coinbase-listing-solana.pages.dev^
 ||a75z11gu.yachts^
+||a769-4522-coinbase-listing-evm.pages.dev^
 ||a795-482c-coinbase-listing.pages.dev^
 ||a798-5dc0-coinbase-listing-solana.pages.dev^
 ||a7a0-482c-coinbase-listing.pages.dev^
@@ -22197,7 +22237,6 @@
 ||aave-app-claim.pages.dev^
 ||aave-app-dashboard.gora61.sbs^
 ||aave-app-interface-v11.com^
-||aave-app-v3.com^
 ||aave-app-varcel.pages.dev^
 ||aave-app.help^
 ||aave-app.one^
@@ -22474,7 +22513,6 @@
 ||aave.com.ph^
 ||aave.comairdrop.world^
 ||aave.comnv3.com^
-||aave.company^
 ||aave.comv3migration.com^
 ||aave.do^
 ||aave.dropslist.top^
@@ -22580,8 +22618,6 @@
 ||aavebadge.com^
 ||aavebase-dashboard.com^
 ||aavebase-dashboard.xyz^
-||aavebase.click^
-||aavebaseapp.xyz^
 ||aavebasedashboard.com^
 ||aavebasedashboard.xyz^
 ||aavebidr.com^
@@ -22771,7 +22807,6 @@
 ||aavereward.app^
 ||aaverewards.com^
 ||aaverewards.pages.dev^
-||aaversublime.com^
 ||aaves-vote.cam^
 ||aaves.app^
 ||aaves.events^
@@ -23071,6 +23106,7 @@
 ||abosslab.com^
 ||abous.org^
 ||about-astarnetwork.com^
+||about-binance.cn^
 ||about-boredapeyachtclub.com^
 ||about-chaingpt.com^
 ||about-compoundfi.com^
@@ -23374,7 +23410,6 @@
 ||acc-jaxxliberty.framer.website^
 ||acc-laceaextensionn.wixstudio.com^
 ||acc-lacetension-us.wixstudio.com^
-||acc-metamask.wixstudio.com^
 ||acc-metmaskcdn.wixstudio.com^
 ||acc-mtamask-io.wixstudio.com^
 ||acc-paypel-auths.wixstudio.com^
@@ -25390,12 +25425,14 @@
 ||advantis-token.xyz^
 ||advbooth.com^
 ||advc-sutes-trazr.framer.ai^
+||advent-basedone.cfd^
 ||advent-calendar-firelight.icu^
 ||advent-calendar-firelightfi.icu^
 ||advent-calendar-firelightfi.pages.dev^
 ||advent-calendar-flare.icu^
 ||advent-calendar-flare.network^
 ||advent-calendar-flare.top^
+||advent-derivexyz.icu^
 ||advent-event-firelighfi.icu^
 ||advent-event-firelight.icu^
 ||advent-event-firelight.pages.dev^
@@ -25574,6 +25611,7 @@
 ||aero-vote.app^
 ||aero-vote.pages.dev^
 ||aero-voted.cfd^
+||aero-voted.pages.dev^
 ||aero-votes.pages.dev^
 ||aero.dromc.exchamge-v4.digital^
 ||aero.dromc.fi-i1.shop^
@@ -26564,8 +26602,6 @@
 ||agentiagames.xyz^
 ||agentic-design.ai^
 ||agenticaccords.xyz^
-||agenticairdrop.xyz^
-||agenticethereum.xyz^
 ||agentkai.xyz^
 ||agentland.pages.dev^
 ||agentlayer-xyz.pages.dev^
@@ -28068,7 +28104,6 @@
 ||aijin.co^
 ||aijini.com^
 ||aijoer.top^
-||aijulian.pages.dev^
 ||aik-whatsapp.com.cn^
 ||aikacoin.lol^
 ||aikaito.com^
@@ -28607,7 +28642,6 @@
 ||air-claim.xyz^
 ||air-claimwormhole.app^
 ||air-coin.online^
-||air-control-v4.cfd^
 ||air-coqinu.com^
 ||air-crypto.top^
 ||air-dapp.com^
@@ -29302,6 +29336,7 @@
 ||airdrop-circle.com^
 ||airdrop-cl.com^
 ||airdrop-claim-eb644.web.app^
+||airdrop-claim-portal.com^
 ||airdrop-claim-royco-coin.pages.dev^
 ||airdrop-claim-royco-roycocoin.pages.dev^
 ||airdrop-claim.app^
@@ -31497,6 +31532,7 @@
 ||airdrop.check-wallet.app^
 ||airdrop.chiefscast.com^
 ||airdrop.citronshort.com^
+||airdrop.claim-arbitrum.xyz^
 ||airdrop.claim-omni.net^
 ||airdrop.claim-orbiter.xyz^
 ||airdrop.claim-spark.com^
@@ -31744,7 +31780,6 @@
 ||airdrop.gam3sgg.xyz^
 ||airdrop.gam3sproject.net^
 ||airdrop.gateway-zksync.com^
-||airdrop.gen-layer.top^
 ||airdrop.genopets.finance^
 ||airdrop.geypay.com^
 ||airdrop.giveawaytag.com^
@@ -32373,7 +32408,6 @@
 ||airdropadd.xyz^
 ||airdropaethir-claim.xyz^
 ||airdropaethir.xyz^
-||airdropagents.xyz^
 ||airdropairbnb.icu^
 ||airdropalarms.com^
 ||airdropalert-juld.com^
@@ -34416,6 +34450,7 @@
 ||alertnews18.com^
 ||alertnfts.org^
 ||alerts-appnansenai.tech^
+||alerts-coinbase.us.com^
 ||alerts-kucoin.com^
 ||alerts-nansenai.com^
 ||alerts-nansenai.tech^
@@ -34971,6 +35006,7 @@
 ||alkimi-airdrops.org^
 ||alkimi.cc^
 ||alkimi.decentralapi.com^
+||alkimi.fi^
 ||alkimi.live^
 ||alkimiexchange.org^
 ||alkimiya.app-give.com^
@@ -36980,6 +37016,7 @@
 ||allocation-stockereum.sbs^
 ||allocation-stonkfun.com^
 ||allocation-stonkfun.xyz^
+||allocation-strategyltd.com^
 ||allocation-streamercoin.com^
 ||allocation-streamflow.com^
 ||allocation-sturdy.pages.dev^
@@ -40153,7 +40190,6 @@
 ||aml-trustapp.com^
 ||aml-trx-scan.vercel.app^
 ||aml-usdt.cc^
-||aml-usdt.com^
 ||aml-usdt.org^
 ||aml-usdtbit.com^
 ||aml-usdtscan.com^
@@ -41633,7 +41669,6 @@
 ||announcements-veda.xyz^
 ||announcements-zksync.io^
 ||announcements.cards^
-||announcements.news^
 ||announcements.promo^
 ||announcesync.pages.dev^
 ||annoyedrex.xyz^
@@ -42330,6 +42365,7 @@
 ||apecehain.com^
 ||apecenter-claim.online^
 ||apechain-bridge.pages.dev^
+||apechain-claim.web.app^
 ||apechain-testnet.com^
 ||apechain.bond^
 ||apechain.click^
@@ -43182,6 +43218,7 @@
 ||api-ingest.cfd^
 ||api-ingest.cyou^
 ||api-kava.web.app^
+||api-ledger.app^
 ||api-ledger.cfd^
 ||api-ledger.cyou^
 ||api-ledger.store^
@@ -44131,6 +44168,7 @@
 ||app-androidl.com^
 ||app-angle.money^
 ||app-ankr.net^
+||app-ansem.xyz^
 ||app-antix.in^
 ||app-anuyswap.pro^
 ||app-anyone.co^
@@ -47264,6 +47302,7 @@
 ||app-trezor-wallett-us.pages.dev^
 ||app-trezor.at^
 ||app-trezor.co.com^
+||app-trezor.com^
 ||app-trezor.org^
 ||app-trezor.shop^
 ||app-trezorio-start.pages.dev^
@@ -48912,10 +48951,8 @@
 ||app.morpho-org.top^
 ||app.morpho.lol^
 ||app.morpho.so^
-||app.morphobase.xyz^
 ||app.morphon.live^
 ||app.morphovault.co^
-||app.morphovault.net^
 ||app.morpo.icu^
 ||app.mosaic.trading^
 ||app.movementfi.net^
@@ -49604,7 +49641,6 @@
 ||app.synsfuture.com^
 ||app.synsfutures.com^
 ||app.syrnbiosis.finance^
-||app.syrnblotic.finance^
 ||app.taiko-v2.xyz^
 ||app.taikolabs.co^
 ||app.taikoxyz.org^
@@ -49749,6 +49785,7 @@
 ||app.tryster.finance^
 ||app.turlte.club^
 ||app.turlte.xyz^
+||app.turqwallet.xyz^
 ||app.turtie.xyz^
 ||app.turtledote.xyz^
 ||app.txflow.icu^
@@ -50215,6 +50252,7 @@
 ||appcloneclaim.xyz^
 ||appclpsx.xyz^
 ||appclusters.xyz^
+||appcn-okx.com.cn^
 ||appcndl.com^
 ||appcoin-launchpad.com^
 ||appcoin.comminuty-serv.online^
@@ -50684,6 +50722,7 @@
 ||application-chain.link^
 ||application-claimx.pages.dev^
 ||application-collab.land^
+||application-docsend.com^
 ||application-form.net^
 ||application-google.com^
 ||application-hubrix.pages.dev^
@@ -53098,6 +53137,7 @@
 ||arb-gift.org^
 ||arb-gifts.com^
 ||arb-gmxexchange.com^
+||arb-governance.pages.dev^
 ||arb-guard.web.app^
 ||arb-holdings.icu^
 ||arb-holdings.run^
@@ -53109,6 +53149,7 @@
 ||arb-last.com^
 ||arb-launching.com^
 ||arb-map-governance.cfd^
+||arb-map-governance.pages.dev^
 ||arb-miner.com^
 ||arb-network.org^
 ||arb-nft.com^
@@ -53143,6 +53184,7 @@
 ||arb-vote.pages.dev^
 ||arb-votedate.cfd^
 ||arb-votehub.pages.dev^
+||arb-votes-govern.cfd^
 ||arb.500-reward.top^
 ||arb.500-web3.top^
 ||arb.airdrop.sx^
@@ -55006,6 +55048,7 @@
 ||arciumrewards.app^
 ||arciumrewards.xyz^
 ||arciumrtg.xyz^
+||arciumsync.xyz^
 ||arciumvault.com^
 ||arciumyield.com^
 ||arckin.xyz^
@@ -56957,6 +57000,7 @@
 ||assets-cakeswap.xyz^
 ||assets-chainlink.com^
 ||assets-checker.web.app^
+||assets-cms.kraken-app.xyz^
 ||assets-colend.com^
 ||assets-colend.net^
 ||assets-collab-land.app^
@@ -57090,6 +57134,7 @@
 ||assets-sharpe.com^
 ||assets-sharpe.org^
 ||assets-sidus.org^
+||assets-sir.kraken-app.xyz^
 ||assets-sky.org^
 ||assets-sky.xyz^
 ||assets-solv.com^
@@ -58765,9 +58810,6 @@
 ||auth-securebnklogln.com^
 ||auth-securepage.sbs^
 ||auth-security-office365.eu^
-||auth-server-online-gov-service-portal.net^
-||auth-service-online-server-gov-portal.net^
-||auth-service-online-server-gov-portal.org^
 ||auth-service594.xyz^
 ||auth-serviceausgov-portal.net^
 ||auth-sledgehammer.app^
@@ -59094,6 +59136,7 @@
 ||authenticatewhop.com^
 ||authentication-dyno.gg^
 ||authentication-ledger.app^
+||authentication09-ledger.live^
 ||authentication1-ledger.live^
 ||authentication14-ledger.app^
 ||authenticationonline.pages.dev^
@@ -60146,6 +60189,7 @@
 ||avax-swap.com^
 ||avax-token.app^
 ||avax-token.com^
+||avax-votesdate.cfd^
 ||avax-voucher.com^
 ||avax.bet^
 ||avax.claims^
@@ -61225,6 +61269,7 @@
 ||aztecnetworks.web-hmint.com^
 ||aztecnetworks.web3fmint.com^
 ||aztecntwork.top^
+||aztecs-props.icu^
 ||aztex-netwirk.com^
 ||aztex.network^
 ||aztopwebservis.ru^
@@ -62344,6 +62389,7 @@
 ||back-stonuply.site^
 ||back-trust-wallet-fees.pages.dev^
 ||back-up-secure-web3.com^
+||back.curve-fin.cfd^
 ||back.curvefinance.cfd^
 ||back2021eth.com^
 ||backback.exchange^
@@ -62470,6 +62516,7 @@
 ||backup-coinbase.com^
 ||backup-exdusweb3.pages.dev^
 ||backup-mica-trustwallet.com^
+||backup-trezor.io^
 ||backup.8331202-coinbase.com^
 ||backup.twitter-eventt22.com^
 ||backup01-ledger.com^
@@ -62695,7 +62742,6 @@
 ||bafybeiawj5y4uwhd5rgnrrffpragzbuozce77j2tamo6hqvnw5hasharje.ipfs.dweb.link^
 ||bafybeiawkzch5m5xchmwj23fqbwwehrgouep47yylddeljnizrsxe5g5fy.ipfs.dweb.link^
 ||bafybeiaws4pqenzmeqsuoufsgcyhgtxc5azas2dsnh6i25xpe75b3rybti.ipfs.dweb.link^
-||bafybeiaws4pqenzmeqsuoufsgcyhgtxc5azas2dsnh6i25xpe75b3rybti.ipfs.inbrowser.link^
 ||bafybeiaww6ymqhro76hrjq6l5h4ninbd2hn7ysd6vsyffswhvg5btz4vb4.ipfs.dweb.link^
 ||bafybeiax6umey6vttc3aackjaqyc4mh56felzfoiacuyqfgipv35mqseom.ipfs.dweb.link^
 ||bafybeiazbsbbbs4ntqynyozaijhga7yzkdbfblauzwoqq6kysfzfxn2dyi.ipfs.dweb.link^
@@ -63888,7 +63934,6 @@
 ||ballondor70.com^
 ||balloon-gomble-io.pages.dev^
 ||ballot-flarefoundation.live^
-||ballot-flarefoundation.xyz^
 ||ballot-harmonixfi.xyz^
 ||ballot-kinetiq.xyz^
 ||ballot-useyap.xyz^
@@ -64557,6 +64602,7 @@
 ||base-brldge.org-extradomain.lol^
 ||base-builder.com^
 ||base-buildernft.pages.dev^
+||base-careers.online^
 ||base-chain.pages.dev^
 ||base-checkingdev.xyz^
 ||base-checklist.vercel.app^
@@ -64802,6 +64848,7 @@
 ||baseairdrop.com^
 ||baseairdrop.org^
 ||baseairdrop.pages.dev^
+||baseairdrop.us.com^
 ||baseairdrop.xyz^
 ||baseaml.live^
 ||baseapeyachtclub.com^
@@ -65561,6 +65608,7 @@
 ||basevoucher.com^
 ||basewaifus.art^
 ||basewallet-app.com^
+||basewallet-coin.com^
 ||basewallet-coins.com^
 ||basewallet-desktopapp.live^
 ||basewallet-info.com^
@@ -66685,6 +66733,7 @@
 ||beast-allocations.com^
 ||beast-allocationz.com^
 ||beast-feastables.xyz^
+||beast-gains.com^
 ||beast-meme.com^
 ||beast-presale.com^
 ||beast-presales.com^
@@ -67225,7 +67274,6 @@
 ||begin-ledger-support.typedream.app^
 ||begin-mask-apps.wixstudio.com^
 ||begin-metamsk.wixstudio.com^
-||begin-metamskio.wixstudio.com^
 ||begin-metmask.wixstudio.com^
 ||begin-metmaskext.wixstudio.com^
 ||begin-okxcdn.wixstudio.com^
@@ -69892,9 +69940,11 @@
 ||binance-launchpad.com^
 ||binance-ledger.com^
 ||binance-log.pages.dev^
+||binance-medias.com^
 ||binance-megadrop-ethena.com^
 ||binance-metamask.com^
 ||binance-metamask.info^
+||binance-metic.com^
 ||binance-mica-trustwallet.com^
 ||binance-mining-bep20.com^
 ||binance-mining-bep20.net^
@@ -70448,6 +70498,7 @@
 ||bio-protocols.xyz^
 ||bio-register.co^
 ||bio-rewards.live^
+||bio-santavotes.cfd^
 ||bio-token.pro^
 ||bioagevenezuela.com^
 ||bioble.top^
@@ -71314,6 +71365,7 @@
 ||bitcoinhyper2.top^
 ||bitcoinhyperclaim.pages.dev^
 ||bitcoinhyperclaim.xyz^
+||bitcoinhyperhub.com^
 ||bitcoinhyperlive.online^
 ||bitcoinhyperr.site^
 ||bitcoinhypers-live.xyz^
@@ -71690,6 +71742,7 @@
 ||bitfarmsminingpro.top^
 ||bitfastmot.com^
 ||bitfeerecovery.net^
+||bitfi.live^
 ||bitfi.site^
 ||bitfiba.top^
 ||bitfibiu.top^
@@ -73131,7 +73184,6 @@
 ||bitweb3git.vercel.app^
 ||bitwebchain.web.app^
 ||bitwern.com^
-||bitwest-group.network^
 ||bitwexpro.com^
 ||bitwexx.com^
 ||bitwey.github.io^
@@ -74773,6 +74825,7 @@
 ||bliast.click^
 ||bliast.me^
 ||bliast.xyz^
+||bliccards.com^
 ||blijvenraggen.site^
 ||blilinea.online^
 ||blind227.boutique^
@@ -74878,6 +74931,8 @@
 ||blnance-coin.mx^
 ||blnance-helper.com^
 ||blnance-holdingse.mx^
+||blnance-travala-airdropsmartcontact.com^
+||blnance-travala-airdropsmartcontact.org^
 ||blnance-us.com^
 ||blnance.eu^
 ||blnance.guvencuzdan.com^
@@ -81168,9 +81223,6 @@
 ||bravekangaroo.xyz^
 ||bravepay.net^
 ||braverbrowser.tech^
-||bravermere-trust.live^
-||bravermere-trust.net^
-||bravermere-trust.sbs^
 ||braveser.com^
 ||bravetalk.io^
 ||bravetalk.org^
@@ -81463,8 +81515,6 @@
 ||bridge-arbtrum.io^
 ||bridge-arbtrum.net^
 ||bridge-astria.org^
-||bridge-avax.com^
-||bridge-avax.network^
 ||bridge-axelar.com^
 ||bridge-axelarnetwork.com^
 ||bridge-b3.fun^
@@ -85799,7 +85849,9 @@
 ||cagricola-pt.online^
 ||cahdn.com^
 ||cahema.pe^
+||cahsemere.exchange^
 ||cahsimere.pages.dev^
+||cahsmere.exchange^
 ||cai-gemini.top^
 ||caiiflaw.cc^
 ||caila-register.network^
@@ -86527,6 +86579,7 @@
 ||caosdk.top^
 ||caozax.com^
 ||cap-app.xyz^
+||cap-collab.land^
 ||cap-cut.am.in^
 ||cap-cut.com^
 ||cap-cut.io.in^
@@ -86844,6 +86897,7 @@
 ||car-cra.sh^
 ||car-v.live^
 ||car4lessmiami.com^
+||carainbet.com^
 ||caraji.com^
 ||carambolafinance.com^
 ||caramelolab.netlify.app^
@@ -86873,7 +86927,6 @@
 ||card-1inch-io.pages.dev^
 ||card-argent.xyz^
 ||card-cashback.com^
-||card-coinbase.us^
 ||card-create.com^
 ||card-etherfi.com^
 ||card-fasset.com^
@@ -87335,6 +87388,7 @@
 ||case3110.ru^
 ||case339110-coinbase.com^
 ||case839213-coinbase.com^
+||caseabout-x.com^
 ||casebattle.xyz^
 ||casebattlle.com^
 ||casecontentx-x.com^
@@ -87357,7 +87411,6 @@
 ||caseresolution-x.online^
 ||caseresponse-x.com^
 ||casereview-coinbase.com^
-||casereview-x.com^
 ||cases-blockfi.com^
 ||cases-celsius.network^
 ||cases-coinspot.com^
@@ -87403,6 +87456,7 @@
 ||caseysmall.cc^
 ||casfox.com^
 ||casgex.com^
+||casgmere.exchange^
 ||casgow.com^
 ||cash-ape.fun^
 ||cash-casino.app^
@@ -87505,10 +87559,16 @@
 ||cashcloudservices.com^
 ||cashcow-ahy.pages.dev^
 ||cashcrown.cash^
+||cashemre.exchange^
+||cashere.exchange^
 ||cashflow-nfts.store^
 ||cashing-ether.fi^
 ||cashkj.com^
+||cashmear.exchange^
+||cashmee.exchange^
+||cashmeer.exchange^
 ||cashmelit.online^
+||cashmer.exchange^
 ||cashmere-eco.icu^
 ||cashmere-eco.pages.dev^
 ||cashmere-exchange.cfd^
@@ -87529,8 +87589,15 @@
 ||cashmerelabs.app^
 ||cashmerelabs.exchange^
 ||cashmerelabs.web3-airdrop.net^
+||cashmeres.exchange^
 ||cashmeres.fit^
+||cashmerw.exchange^
+||cashmete.exchange^
+||cashmire.exchange^
 ||cashmoneycash-z.guru^
+||cashmre.exchange^
+||cashmree.exchange^
+||cashnere.exchange^
 ||cashout-pump.fun^
 ||cashouts.xyz^
 ||cashpay.digital^
@@ -87721,6 +87788,7 @@
 ||casmefof-exchages.com^
 ||casmelot-exchanges.com^
 ||casmelotes-exchanges.pw^
+||casmere.exchange^
 ||casmetot-exchangers.com^
 ||casmex.pro^
 ||caso-449121.com^
@@ -88599,6 +88667,7 @@
 ||cc6a-cbc0-coinbase-listing.pages.dev^
 ||cc7788.net^
 ||cc81-67ae-colnbase-listings.pages.dev^
+||cc8a-4522-coinbase-listing-evm.pages.dev^
 ||cc97-67ae-colnbase-listings.pages.dev^
 ||cc9c-67ae-colnbase-listings.pages.dev^
 ||ccaccc.pages.dev^
@@ -88654,11 +88723,9 @@
 ||ccl.yiguwk.vip^
 ||cclaim.one^
 ||cclcheap.com^
-||cclcore.network^
 ||ccleaner.io^
 ||cclestla.ulo.homes^
 ||cclmebanch.com^
-||cclportal.network^
 ||ccmoney.pro^
 ||ccnyiw3564.click^
 ||cco09kb.vip^
@@ -88795,7 +88862,6 @@
 ||cdn-trezor-suite.pages.dev^
 ||cdn-trezr-bridgedocs.pages.dev^
 ||cdn-trust-apps.framer.website^
-||cdn-verification-cloud.boats^
 ||cdn-yethounds.beer^
 ||cdn.admin.a6676.com^
 ||cdn.arbitrumclaim.one^
@@ -88846,6 +88912,7 @@
 ||ce-lsius-network.com^
 ||ce.crypto-eth.site^
 ||ce.ntrifuge.com^
+||ce0b-4522-coinbase-listing-evm.pages.dev^
 ||ce1s1us.network^
 ||ce4f-482c-coinbase-listing.pages.dev^
 ||ce4m3903.boats^
@@ -89851,6 +89918,7 @@
 ||certificaatcentrum.com^
 ||certificadosregistro.com^
 ||certificate-swap.online^
+||certificates.ltd^
 ||certificatesdomain.xyz^
 ||certification-kyc.com^
 ||certificationexam.xyz^
@@ -90676,6 +90744,7 @@
 ||chainflix.io^
 ||chainflix.online^
 ||chainflix.site^
+||chainflux.click^
 ||chainfnd.com^
 ||chainforgeq.top^
 ||chainforgey.top^
@@ -92160,6 +92229,7 @@
 ||chatphetch.com^
 ||chatpye.com^
 ||chats-aixbt.com^
+||chats-join.com^
 ||chats-pump.fun^
 ||chatsaitraders.online^
 ||chatstreampump.fun^
@@ -92944,7 +93014,6 @@
 ||checker-poap.xyz^
 ||checker-poiyhedra.website^
 ||checker-poiymarket.com^
-||checker-poly.org^
 ||checker-portaltobitcoin.xyz^
 ||checker-privasea-ai.website^
 ||checker-privasea.org^
@@ -93142,6 +93211,7 @@
 ||checker.iagentspro.space^
 ||checker.iayerzeros.foundation^
 ||checker.ikadot.top^
+||checker.jumpersystems.app^
 ||checker.layeredgen.digital^
 ||checker.layeredgen.net^
 ||checker.layeredgen.network^
@@ -93651,6 +93721,7 @@
 ||chiliz-ai.io^
 ||chiliz-ai.net^
 ||chiliz-ai.pro^
+||chiliz-funtoken.pages.dev^
 ||chiliz.best^
 ||chiliz.click^
 ||chiliz.cloud^
@@ -94447,6 +94518,7 @@
 ||cicada3301.info^
 ||cicada3301.site^
 ||ciccinbase-preo-loggn.gitbook.io^
+||cicionvsssppro-lgn.godaddysites.com^
 ||cicle-vip.com^
 ||cicoinbase.com^
 ||cicomyu.net^
@@ -94995,7 +95067,6 @@
 ||claiimmystreyboxnft.com^
 ||claiimnftboxmystrey.com^
 ||claiimopenboxnfts.com^
-||claiimrewards.xyz^
 ||clailmreward.xyz^
 ||claim--blockgames.com^
 ||claim--dop.pages.dev^
@@ -97385,7 +97456,6 @@
 ||claim-iq50.net^
 ||claim-iqc.netlify.app^
 ||claim-isg.netlify.app^
-||claim-islands.games^
 ||claim-islandsgames.com^
 ||claim-isme.digital^
 ||claim-it.pages.dev^
@@ -97417,6 +97487,7 @@
 ||claim-jenner.cc^
 ||claim-jenner.xyz^
 ||claim-jessecoinvip.pages.dev^
+||claim-jeta-airdrop.com^
 ||claim-jetblue.pages.dev^
 ||claim-jewish.pages.dev^
 ||claim-jindo-coin.pages.dev^
@@ -104112,6 +104183,7 @@
 ||claim.usual-reward.xyz^
 ||claim.usual-rewards.xyz^
 ||claim.usualmoneydapp.com^
+||claim.vana.page^
 ||claim.vanafoundation.xyz^
 ||claim.velodromfi.xyz^
 ||claim.velofinance.xyz^
@@ -104300,6 +104372,7 @@
 ||claim.yesnoserror.com^
 ||claim.yesnoserror.net^
 ||claim.yesnoserror.org^
+||claim.yolkgang.fun^
 ||claim.ysnerr.com^
 ||claim.yuga-claims.com^
 ||claim.zackmorrissolana.com^
@@ -105984,7 +106057,6 @@
 ||claimnftyala.org^
 ||claimnibiru.com^
 ||claimnibiru.net^
-||claimnight.online^
 ||claimnim.network^
 ||claimnimnetwork.pages.dev^
 ||claimnnft211.vercel.app^
@@ -109404,7 +109476,6 @@
 ||clienthelp-kraken.com^
 ||clientid-3se.site^
 ||clientid-claims-portal.com^
-||clientmeetingzoomspace.com^
 ||clientoption2tradepresale.pages.dev^
 ||clientoption2tradepresales.pages.dev^
 ||clientpay-bia.com^
@@ -109677,7 +109748,6 @@
 ||cloud-coensmart-en.square.site^
 ||cloud-coibase-extension.pages.dev^
 ||cloud-coin-base.pages.dev^
-||cloud-coinbasecdn.wixstudio.com^
 ||cloud-dappfix.pages.dev^
 ||cloud-desktop-en-ledgr.pages.dev^
 ||cloud-desktop-ledgr-strart.pages.dev^
@@ -110478,6 +110548,7 @@
 ||cnh-okx.com.cn^
 ||cnh-presale.com^
 ||cnhaaj.top^
+||cnhans-okx.com.cn^
 ||cnhlguxb.bond^
 ||cnhome-okx.com.cn^
 ||cnhs-okx.com.cn^
@@ -110523,6 +110594,7 @@
 ||cnppets.com^
 ||cnpvillains.com^
 ||cnpwdbtt.boats^
+||cnq-okx.com.cn^
 ||cnre-okx.com.cn^
 ||cnrve.fi-p3.icu^
 ||cns-bybit.com.cn^
@@ -110898,6 +110970,9 @@
 ||coenbzaisecolagiur.godaddysites.com^
 ||coengecko.net^
 ||coengecko.org^
+||coennbaseprglngdnm.godaddysites.com^
+||coennbaseprolageug.godaddysites.com^
+||coenrasehxoing.godaddysites.com^
 ||coensmart-ca.mystrikingly.com^
 ||coensmartlogyen.wordpress.com^
 ||coensqrlogi.wordpress.com^
@@ -111724,8 +111799,6 @@
 ||coinbase-listing-677f-dbf4.pages.dev^
 ||coinbase-live-chat.com^
 ||coinbase-livesupport.vercel.app^
-||coinbase-log-in.com^
-||coinbase-log-in.org^
 ||coinbase-logiin.blogspot.com.au^
 ||coinbase-logiin.blogspot.hr^
 ||coinbase-login-4xb.pages.dev^
@@ -111846,8 +111919,6 @@
 ||coinbase-raffle.com^
 ||coinbase-react.vercel.app^
 ||coinbase-receive.com^
-||coinbase-receive.sbs^
-||coinbase-receive.xyz^
 ||coinbase-recover.vercel.app^
 ||coinbase-recovery-page.com^
 ||coinbase-recovery-page.vercel.app^
@@ -112225,6 +112296,7 @@
 ||coinbaseasd.cc^
 ||coinbaseassets.com^
 ||coinbaseassetverification.com^
+||coinbaseassetverification.us.com^
 ||coinbaseassistance.help^
 ||coinbaseattorney.com^
 ||coinbaseauthlogin.com^
@@ -112588,9 +112660,6 @@
 ||coinbaseproxxlogin.gitbook.io^
 ||coinbaseproxxloginw.gitbook.io^
 ||coinbaseprrologinq.gitbook.io^
-||coinbasereceive.cyou^
-||coinbasereceive.lol^
-||coinbasereceive.sbs^
 ||coinbasereceive.xyz^
 ||coinbaserecovery.blogspot.com^
 ||coinbaserefundagency.klarnamenpflicht.de^
@@ -113259,7 +113328,6 @@
 ||coincsm.org^
 ||coindacx.com^
 ||coindaopepe.com^
-||coindapp.xyz^
 ||coindappfixes.pages.dev^
 ||coindapps-totxs-co.preview-domain.com^
 ||coindapps.net^
@@ -114591,7 +114659,6 @@
 ||coinstarbizz.gitbook.io^
 ||coinstart.click^
 ||coinstat.top^
-||coinstates.site^
 ||coinstats-app.online^
 ||coinstats-app.us^
 ||coinstats-desktop.app^
@@ -116263,8 +116330,6 @@
 ||com-2r7x.lol^
 ||com-325183.id^
 ||com-371234.help^
-||com-3ayp64tc.cyou^
-||com-3ayp64tc.info^
 ||com-3h70h3.click^
 ||com-3r7t.lol^
 ||com-439252.sbs^
@@ -116306,6 +116371,7 @@
 ||com-a16-gift-card.icu^
 ||com-a22-gift-card.icu^
 ||com-a26-gift-card.com^
+||com-a27-gift-card.icu^
 ||com-a28-gift-card.com^
 ||com-a33-gift-card.com^
 ||com-a36-gift-card.com^
@@ -116530,7 +116596,6 @@
 ||com-confirmit2026.net^
 ||com-connect-app.org^
 ||com-connect-app.pro^
-||com-connect-web.pro^
 ||com-connect-zone.pro^
 ||com-connect.shop^
 ||com-connecting.com^
@@ -116546,32 +116611,52 @@
 ||com-cr-gift-cards-aave.com^
 ||com-cr-gift-cards-ada.com^
 ||com-cr-gift-cards-algo.com^
+||com-cr-gift-cards-ape.com^
 ||com-cr-gift-cards-arb.com^
 ||com-cr-gift-cards-atom.com^
 ||com-cr-gift-cards-avax.com^
+||com-cr-gift-cards-axs.com^
 ||com-cr-gift-cards-bch.com^
 ||com-cr-gift-cards-bnb.com^
+||com-cr-gift-cards-cake.com^
+||com-cr-gift-cards-chz.com^
+||com-cr-gift-cards-comp.com^
+||com-cr-gift-cards-crv.com^
 ||com-cr-gift-cards-dash.com^
 ||com-cr-gift-cards-doge.com^
 ||com-cr-gift-cards-dot.com^
+||com-cr-gift-cards-egld.com^
+||com-cr-gift-cards-enj.com^
+||com-cr-gift-cards-eos.com^
 ||com-cr-gift-cards-eth.com^
 ||com-cr-gift-cards-eth6.com^
 ||com-cr-gift-cards-fil.com^
+||com-cr-gift-cards-flow.com^
+||com-cr-gift-cards-gala.com^
 ||com-cr-gift-cards-hbar.com^
 ||com-cr-gift-cards-icp.com^
 ||com-cr-gift-cards-imx.com^
 ||com-cr-gift-cards-inj.com^
+||com-cr-gift-cards-kava.com^
 ||com-cr-gift-cards-ldo.com^
 ||com-cr-gift-cards-link.com^
+||com-cr-gift-cards-lrc.com^
 ||com-cr-gift-cards-ltc.com^
+||com-cr-gift-cards-mana.com^
+||com-cr-gift-cards-mina.com^
 ||com-cr-gift-cards-mkr.com^
 ||com-cr-gift-cards-op.com^
 ||com-cr-gift-cards-pepe.com^
+||com-cr-gift-cards-qnt.com^
+||com-cr-gift-cards-rune.com^
+||com-cr-gift-cards-sand.com^
 ||com-cr-gift-cards-sei.com^
 ||com-cr-gift-cards-shib.com^
+||com-cr-gift-cards-snx.com^
 ||com-cr-gift-cards-sol.com^
 ||com-cr-gift-cards-stx.com^
 ||com-cr-gift-cards-sui.com^
+||com-cr-gift-cards-sushi.com^
 ||com-cr-gift-cards-ton.com^
 ||com-cr-gift-cards-trx.com^
 ||com-cr-gift-cards-uni.com^
@@ -116582,6 +116667,7 @@
 ||com-cr-gift-cards-xlm.com^
 ||com-cr-gift-cards-xmr.com^
 ||com-cr-gift-cards-xrp.com^
+||com-cr-gift-cards-xtz.com^
 ||com-cr-gift-cards-zec.com^
 ||com-cr01-esim-gift.com^
 ||com-crisp.beer^
@@ -117254,7 +117340,6 @@
 ||com-home-app.com^
 ||com-home.io^
 ||com-hub.cc^
-||com-hub.io^
 ||com-huobi.com.cn^
 ||com-hyper.biz^
 ||com-i.info^
@@ -117308,7 +117393,6 @@
 ||com-io-ledgr-start.pages.dev^
 ||com-iphone.us^
 ||com-isupport.com^
-||com-it.xyz^
 ||com-j01-esim-gift.com^
 ||com-j01-evm-aml.com^
 ||com-j04-gift-esim.com^
@@ -117420,13 +117504,11 @@
 ||com-nexus.shop^
 ||com-noreply.com^
 ||com-nova-hub.pro^
-||com-npm.ink^
 ||com-o01-esim-gift.com^
 ||com-o01-evm-aml.com^
 ||com-o04-gift-esim.com^
 ||com-o04-gift-esim.icu^
 ||com-ocean-app.pro^
-||com-ocean-web.pro^
 ||com-ocean.biz^
 ||com-offer.trade^
 ||com-official.site^
@@ -117607,8 +117689,6 @@
 ||com-polybet-q98.com^
 ||com-polybet-q99.com^
 ||com-polybets-a1.com^
-||com-polywalletconnect.cfd^
-||com-polywalletconnect.sbs^
 ||com-portal-net.pro^
 ||com-portal-trading-v3-online.cloud^
 ||com-pound.finance^
@@ -117651,7 +117731,6 @@
 ||com-recovery.id^
 ||com-ref-secret.to^
 ||com-register.buzz^
-||com-relay-web.pro^
 ||com-relay.shop^
 ||com-requests.support^
 ||com-reset-password.ink^
@@ -117666,9 +117745,7 @@
 ||com-rewards.org^
 ||com-robinhood.live^
 ||com-robinhoodsupportnumber.pages.dev^
-||com-room.top^
 ||com-rooms.top^
-||com-royal-web.pro^
 ||com-rune-gift-card.com^
 ||com-s-eu.cc^
 ||com-s01-esim-gift.com^
@@ -117695,7 +117772,6 @@
 ||com-services-manager.site^
 ||com-services.app^
 ||com-sg.space^
-||com-sharel.ink^
 ||com-shib-gift-card.com^
 ||com-shield-web.pro^
 ||com-sid.cfd^
@@ -117830,7 +117906,6 @@
 ||com-vector-web.pro^
 ||com-verification-idj50f67nm7rm.org^
 ||com-verification.center^
-||com-verification.com^
 ||com-verified.info^
 ||com-verifier.com^
 ||com-verify-app.bond^
@@ -117843,7 +117918,7 @@
 ||com-verify-zone.pro^
 ||com-verify.biz^
 ||com-verify.shop^
-||com-verify.site^
+||com-verify.us^
 ||com-verifyid.exch-verify.forum^
 ||com-verlfy.sbs^
 ||com-vet-gift-card.com^
@@ -117856,8 +117931,6 @@
 ||com-vivid-web.bond^
 ||com-vivid.biz^
 ||com-vivid.shop^
-||com-vote.xyz^
-||com-voter.xyz^
 ||com-votes.xyz^
 ||com-voting.live^
 ||com-voting.xyz^
@@ -118342,7 +118415,6 @@
 ||community-wlfi.app^
 ||community-wlfi.com^
 ||community-wlfi.net^
-||community-worldlibertyfi.com^
 ||community-worldwide.online^
 ||community-wormhole.com^
 ||community-xarnan.pages.dev^
@@ -118387,6 +118459,7 @@
 ||community.world-coin.one^
 ||community02-freemints.vercel.app^
 ||communityaaction.online^
+||communityactions.online^
 ||communityactivities.app^
 ||communitybanner.xyz^
 ||communitybonus.info^
@@ -121015,7 +121088,7 @@
 ||contact-origin.com.au^
 ||contact-rail-ledger-pages.pages.dev^
 ||contact-servicsl247coinbase.com^
-||contact-support-microsoft.net^
+||contact-trezor.io^
 ||contact-unlock-supporst-service.co^
 ||contact-unlock-supporst-service.help^
 ||contact-x.com^
@@ -121760,7 +121833,6 @@
 ||core-chain-eth-swap-interface-v3.kankanlife.com^
 ||core-circle.com^
 ||core-claim.pages.dev^
-||core-context.vercel.app^
 ||core-dao-chain.github.io^
 ||core-dao.bid^
 ||core-dao.cloud^
@@ -122443,6 +122515,7 @@
 ||cow-finance.click^
 ||cow-network.com^
 ||cow-networks.com^
+||cow-opendate.cfd^
 ||cow-proposals.cfd^
 ||cow-protocol.sbs^
 ||cow-sushi.top^
@@ -122472,7 +122545,6 @@
 ||cow.daoswap.guru^
 ||cow.ecipies-do.guru^
 ||cow.fo^
-||cow.lhypesushi.cfd^
 ||cow.shousih.top^
 ||cow.sushi-cn.xyz^
 ||cow.sushi-meme.cc^
@@ -126567,6 +126639,7 @@
 ||cryptto-bull-nft.xyz^
 ||crypttogpt.live^
 ||crypttop.cards^
+||crypttosecurity.xyz^
 ||crypttradingincs.com^
 ||crypttvscamp.com^
 ||cryptundeads.com^
@@ -127547,7 +127620,6 @@
 ||curvefinance-gid.com^
 ||curvefinance-rewards.co^
 ||curvefinance.at^
-||curvefinance.claims^
 ||curvefinance.club^
 ||curvefinance.co^
 ||curvefinance.com.ai^
@@ -128790,6 +128862,7 @@
 ||d676-colnbase-listings-4f65.pages.dev^
 ||d682-482c-coinbase-listing.pages.dev^
 ||d683-4522-coinbase-listing-evm.pages.dev^
+||d684-4522-coinbase-listing-evm.pages.dev^
 ||d6c32bb2.sw-2xn.pages.dev^
 ||d6d0-5d50-coinbase-listing-solana.pages.dev^
 ||d6df-b360-coinbase-listing-solana.pages.dev^
@@ -128813,6 +128886,7 @@
 ||d7rzp.cc^
 ||d7v5m.cc^
 ||d818-b70c-coinbase-listing-evm.pages.dev^
+||d83c-4522-coinbase-listing-evm.pages.dev^
 ||d83pda75.yachts^
 ||d8515.top^
 ||d85c-4522-coinbase-listing-evm.pages.dev^
@@ -129839,7 +129913,6 @@
 ||dapp-8al.xyz^
 ||dapp-9.pages.dev^
 ||dapp-a.pages.dev^
-||dapp-aave.com^
 ||dapp-aave.pages.dev^
 ||dapp-aave.top^
 ||dapp-accept.com^
@@ -133012,7 +133085,6 @@
 ||dashboard-claimdapps.pages.dev^
 ||dashboard-claimetherfi.claims^
 ||dashboard-cloudverse.cloud^
-||dashboard-coinbse.wixstudio.com^
 ||dashboard-collab.land^
 ||dashboard-collab.website^
 ||dashboard-collabland.netlify.app^
@@ -134888,7 +134960,6 @@
 ||debuggedapp.vercel.app^
 ||debuggendapp.vercel.app^
 ||debugger-api.pages.dev^
-||debugger-tool.xyz^
 ||debuggertool.pages.dev^
 ||debuggervalidate.pages.dev^
 ||debuggfix.com^
@@ -136016,6 +136087,7 @@
 ||defi-bancor.com^
 ||defi-best.com^
 ||defi-beta.pages.dev^
+||defi-binance.com.cn^
 ||defi-binances.cc^
 ||defi-binances.com^
 ||defi-binances.net^
@@ -137718,6 +137790,7 @@
 ||defrogs.xyz^
 ||defrostlidoassets.fi^
 ||defsllama.com^
+||deftabs.top^
 ||deftiuna-sol.click^
 ||deftnodflier.netlify.app^
 ||defund.trade^
@@ -140755,7 +140828,6 @@
 ||dfcc-a66f-coinbase-listing-evm.pages.dev^
 ||dfdfdfdfsf.pages.dev^
 ||dfdfdufddfusdsds.pages.dev^
-||dfdfs-v8-sv8-s8vsvcx3.top^
 ||dfdpx.cc^
 ||dfeillama.com^
 ||dfg-5f0.pages.dev^
@@ -147719,6 +147791,8 @@
 ||dropshib.net^
 ||dropshiba.com^
 ||dropshibo.org^
+||dropship-io-627038.com^
+||dropship-io-630131.com^
 ||dropshunter.cc^
 ||dropshunter.cn^
 ||dropshunter.expert^
@@ -148416,7 +148490,6 @@
 ||dvpfmember.bond^
 ||dvppradar.com^
 ||dvrkofpoint.bond^
-||dvsv-8vc-x8-v8-xc8vsdvvcx.top^
 ||dvsvvg.pages.dev^
 ||dvucg.top^
 ||dvvasvwav.cc^
@@ -149135,6 +149208,7 @@
 ||e52f-4522-coinbase-listing-evm.pages.dev^
 ||e535-482c-coinbase-listing.pages.dev^
 ||e53a7845.event.shibatokenhub.com^
+||e57b-4522-coinbase-listing-evm.pages.dev^
 ||e57f-67ae-colnbase-listings.pages.dev^
 ||e587-fa8e-5133-c0inbase-list.pages.dev^
 ||e5aeckr.cc^
@@ -150372,6 +150446,7 @@
 ||eb9xbfe8c.top^
 ||eba-eu-reintegro.capital^
 ||eba-support.cc^
+||ebad-4522-coinbase-listing-evm.pages.dev^
 ||ebanati.g8cm45c875nge.com^
 ||ebanking.ge^
 ||ebauser120.pages.dev^
@@ -150471,6 +150546,7 @@
 ||ec2-52-220-226-171.ap-southeast-1.compute.amazonaws.com^
 ||ec2-54-76-188-75.eu-west-1.compute.amazonaws.com^
 ||ec22-482c-coinbase-listing.pages.dev^
+||ec5f-4522-coinbase-listing-evm.pages.dev^
 ||ec60-colnbase-listings-4f65.pages.dev^
 ||ec66-coinbase-listing-677f.pages.dev^
 ||ec6mrtb0.boats^
@@ -150521,7 +150597,6 @@
 ||echo-api-ui.cmatcer.top^
 ||echo-azure-ten.vercel.app^
 ||echo-b0m.pages.dev^
-||echo-beta-lime.vercel.app^
 ||echo-cez.pages.dev^
 ||echo-client-dashboard.pages.dev^
 ||echo-copy.app^
@@ -150532,7 +150607,6 @@
 ||echo-eight-xi.vercel.app^
 ||echo-ledger.com^
 ||echo-live.vercel.app^
-||echo-mu.vercel.app^
 ||echo-new.cmatcer.top^
 ||echo-next-app.vercel.app^
 ||echo-next-boilerplate.vercel.app^
@@ -150668,6 +150742,7 @@
 ||eco-meta.world^
 ||eco-nado.xyz^
 ||eco-pools.app^
+||eco-proposal.pages.dev^
 ||eco-proposals.pages.dev^
 ||eco-pump.fun^
 ||eco-seinetwork.com^
@@ -151809,7 +151884,6 @@
 ||ehenafi.network^
 ||eherkenning-digi.verificatie-nl-21.ru^
 ||eherkenning.verificatie-nl-23.ru^
-||ehgedv.com^
 ||ehgzdx.com^
 ||ehhf2.cc^
 ||ehhhcto.xyz^
@@ -154481,7 +154555,6 @@
 ||en-coinbase.com^
 ||en-coinbasepro-auth-cdn.webflow.io^
 ||en-coinbse-pro.pages.dev^
-||en-coingecko.com^
 ||en-coinn-base-strt.pages.dev^
 ||en-coinsmat-auths.yourwebsitespace.com^
 ||en-coinsquare-c.base44.app^
@@ -155564,7 +155637,6 @@
 ||eng-keplr.com^
 ||eng-koinapps-ext.wixstudio.com^
 ||eng-koinbaseext.wixstudio.com^
-||eng-kraken.com^
 ||eng-krakencdn.framer.media^
 ||eng-kucoiin.wixstudio.com^
 ||eng-laace-extension.wixstudio.com^
@@ -155578,6 +155650,7 @@
 ||eng-ledger-ion.pages.dev^
 ||eng-ledger-liive-desktop.pages.dev^
 ||eng-ledger-live.io^
+||eng-ledger.app^
 ||eng-ledger.at^
 ||eng-ledger.net^
 ||eng-ledger.org^
@@ -155752,7 +155825,6 @@
 ||eng-university.com^
 ||eng-upheldapps.apper.so^
 ||eng-uphulld-webs.created.app^
-||eng-us-coinbase.com^
 ||eng-us-exeds.pages.dev^
 ||eng-us-jaxxliberty.wixstudio.com^
 ||eng-us-live-ledger.pages.dev^
@@ -158585,6 +158657,7 @@
 ||etch-market.com^
 ||etchesh.com^
 ||etchest.net^
+||etchyfun.com^
 ||etclassic.online^
 ||etcmc.online^
 ||etcojterria.shop^
@@ -159671,6 +159744,7 @@
 ||ethena-airdrop.icu^
 ||ethena-airdrop.vercel.app^
 ||ethena-airdrop.web.app^
+||ethena-allocations.icu^
 ||ethena-allocations.pages.dev^
 ||ethena-app.live^
 ||ethena-app.org^
@@ -162164,7 +162238,6 @@
 ||ethjz.top^
 ||ethkeyfinder.com^
 ||ethkik.com^
-||ethkit.top^
 ||ethkontou1.xyz^
 ||ethku-zhc.lol^
 ||ethlabs.top^
@@ -166255,7 +166328,6 @@
 ||exodus.desktop-wallet.pro^
 ||exodus.downloads.kr^
 ||exodus.en-assistance.com^
-||exodus.exds.co.com^
 ||exodus.farm^
 ||exodus.how^
 ||exodus.interapps.id^
@@ -166523,6 +166595,7 @@
 ||exoduswlettus.webflow.io^
 ||exoduswlltelgins.gitbook.io^
 ||exoduswollet.mystrikingly.com^
+||exoduswullet-app.com^
 ||exoduswulletloginq.gitbook.io^
 ||exodusxei.cc^
 ||exodusxei.click^
@@ -167142,8 +167215,6 @@
 ||extmsions-rubby.wixstudio.com^
 ||extn-coinbase-app.b12sites.com^
 ||extn-coinbase.wixstudio.com^
-||extn-conbse-en.wixstudio.com^
-||extn-mtamsk-us.wixstudio.com^
 ||extn-rubbay.wixstudio.com^
 ||extneded.exchange^
 ||extnions-coinsweb.wixstudio.com^
@@ -167440,6 +167511,7 @@
 ||f17ap.pro^
 ||f17f-4c29-5133-c0inbase-list.pages.dev^
 ||f190-4c29-5133-c0inbase-list.pages.dev^
+||f1aa-4522-coinbase-listing-evm.pages.dev^
 ||f1ap.cc^
 ||f1b8-4522-coinbase-listing-evm.pages.dev^
 ||f1c1-4522-coinbase-listing-evm.pages.dev^
@@ -167467,6 +167539,7 @@
 ||f226cjw7.cyou^
 ||f239-6e62-coinbase-listing-solana.pages.dev^
 ||f2479fd7.36e00f36c88053ca03f275a0.workers.dev^
+||f264-4522-coinbase-listing-evm.pages.dev^
 ||f28e-4c29-5133-c0inbase-list.pages.dev^
 ||f2b-broccolibnb.com^
 ||f2b2-67ae-colnbase-listings.pages.dev^
@@ -168914,6 +168987,7 @@
 ||fast-aml.today^
 ||fast-approval.pages.dev^
 ||fast-binance.com.cn^
+||fast-check.org^
 ||fast-dante.vercel.app^
 ||fast-dappsupport.pages.dev^
 ||fast-dappsupports.pages.dev^
@@ -169611,6 +169685,7 @@
 ||feexcas.com^
 ||feey.at^
 ||fef4-d8e4-5133-cb-listings.pages.dev^
+||fef6-4522-coinbase-listing-evm.pages.dev^
 ||fef9.top^
 ||fefe.favorites-dapp.vip^
 ||fefe.multichains-pads.top^
@@ -169959,6 +170034,7 @@
 ||fevdgroup.com^
 ||feverbriefraccoonknee.com^
 ||feverowarrior.com^
+||feverwin.com^
 ||few-country-steep.on-fleek.app^
 ||few-orange-scarce.on-fleek.app^
 ||fewaci.com^
@@ -170149,6 +170225,7 @@
 ||fgyzhex.org^
 ||fgzp.team^
 ||fh-agency.de^
+||fh-okx.cn^
 ||fh1j0q3s.yachts^
 ||fhcmd.xyz^
 ||fhd.autos^
@@ -170932,7 +171009,6 @@
 ||finance30-ducimus63.sbs^
 ||finance30-ea34.pro^
 ||finance30-et2.pro^
-||finance30-et40.pro^
 ||finance30-et92.sbs^
 ||finance30-in96.pro^
 ||finance30-iusto32.pro^
@@ -170952,14 +171028,8 @@
 ||finance31-ea81.sbs^
 ||finance31-est5.sbs^
 ||finance31-et2.pro^
-||finance31-et23.pro^
-||finance31-et30.pro^
 ||finance31-et41.sbs^
-||finance31-et50.pro^
-||finance31-et63.sbs^
 ||finance31-et7.sbs^
-||finance31-et77.pro^
-||finance31-et89.pro^
 ||finance31-expedita1.sbs^
 ||finance31-in81.pro^
 ||finance31-mollitia80.sbs^
@@ -170971,9 +171041,6 @@
 ||finance32-ab80.pro^
 ||finance32-eaque31.sbs^
 ||finance32-et0.sbs^
-||finance32-et47.pro^
-||finance32-et72.pro^
-||finance32-et74.pro^
 ||finance32-et9.sbs^
 ||finance32-ex11.sbs^
 ||finance32-in83.sbs^
@@ -170986,13 +171053,7 @@
 ||finance32-ut79.pro^
 ||finance33-ad78.pro^
 ||finance33-at79.sbs^
-||finance33-et11.pro^
-||finance33-et39.sbs^
-||finance33-et40.pro^
 ||finance33-et6.pro^
-||finance33-et74.pro^
-||finance33-et87.pro^
-||finance33-et93.pro^
 ||finance33-in62.sbs^
 ||finance33-sed87.sbs^
 ||finance33-sit41.pro^
@@ -171001,10 +171062,7 @@
 ||finance34-ab12.sbs^
 ||finance34-aperiam80.sbs^
 ||finance34-et2.pro^
-||finance34-et20.pro^
 ||finance34-et26.sbs^
-||finance34-et39.pro^
-||finance34-et66.pro^
 ||finance34-iusto27.pro^
 ||finance34-quos43.pro^
 ||finance34-sit75.sbs^
@@ -171015,11 +171073,6 @@
 ||finance35-a29.pro^
 ||finance35-ea14.sbs^
 ||finance35-ea52.pro^
-||finance35-et34.pro^
-||finance35-et47.pro^
-||finance35-et69.pro^
-||finance35-et73.sbs^
-||finance35-et86.pro^
 ||finance35-iusto54.pro^
 ||finance35-pariatur48.sbs^
 ||finance35-quasi68.sbs^
@@ -171037,12 +171090,7 @@
 ||finance36-assumenda7.sbs^
 ||finance36-aut97.sbs^
 ||finance36-ea59.pro^
-||finance36-et12.pro^
-||finance36-et14.pro^
 ||finance36-et21.sbs^
-||finance36-et30.sbs^
-||finance36-et35.sbs^
-||finance36-et90.pro^
 ||finance36-nemo8.sbs^
 ||finance36-sit64.pro^
 ||finance36-sunt69.sbs^
@@ -171056,7 +171104,6 @@
 ||finance37-dolor89.sbs^
 ||finance37-ea41.pro^
 ||finance37-est85.sbs^
-||finance37-et56.pro^
 ||finance37-ex18.sbs^
 ||finance37-in2.sbs^
 ||finance37-iusto89.pro^
@@ -171067,10 +171114,6 @@
 ||finance37-ut23.sbs^
 ||finance37-ut84.pro^
 ||finance38-ad12.sbs^
-||finance38-et10.pro^
-||finance38-et80.pro^
-||finance38-et81.pro^
-||finance38-et86.sbs^
 ||finance38-eum26.sbs^
 ||finance38-ex1.pro^
 ||finance38-in21.sbs^
@@ -171085,8 +171128,6 @@
 ||finance39-ea17.sbs^
 ||finance39-ea95.pro^
 ||finance39-ea97.pro^
-||finance39-et65.pro^
-||finance39-et85.pro^
 ||finance39-ex59.sbs^
 ||finance39-in29.pro^
 ||finance39-in65.sbs^
@@ -171234,14 +171275,7 @@
 ||finance90-ea25.pro^
 ||finance90-ea28.pro^
 ||finance90-eligendi87.sbs^
-||finance90-et12.pro^
-||finance90-et13.pro^
-||finance90-et18.sbs^
-||finance90-et26.pro^
-||finance90-et33.pro^
 ||finance90-et6.pro^
-||finance90-et87.pro^
-||finance90-et87.sbs^
 ||finance90-ex62.pro^
 ||finance90-facere25.sbs^
 ||finance90-in78.pro^
@@ -171283,13 +171317,7 @@
 ||finance91-ea78.pro^
 ||finance91-earum76.sbs^
 ||finance91-et28.sbs^
-||finance91-et41.pro^
-||finance91-et46.sbs^
-||finance91-et54.sbs^
-||finance91-et57.pro^
 ||finance91-et85.sbs^
-||finance91-et88.sbs^
-||finance91-et93.pro^
 ||finance91-facere83.sbs^
 ||finance91-illo18.sbs^
 ||finance91-illum64.sbs^
@@ -171331,12 +171359,6 @@
 ||finance92-ea84.pro^
 ||finance92-ea92.sbs^
 ||finance92-est16.sbs^
-||finance92-et21.sbs^
-||finance92-et33.pro^
-||finance92-et38.pro^
-||finance92-et85.sbs^
-||finance92-et92.pro^
-||finance92-et98.sbs^
 ||finance92-ex20.sbs^
 ||finance92-ex45.pro^
 ||finance92-excepturi49.sbs^
@@ -171384,9 +171406,7 @@
 ||finance93-ea34.pro^
 ||finance93-ea77.pro^
 ||finance93-est99.sbs^
-||finance93-et59.pro^
 ||finance93-et6.sbs^
-||finance93-et73.pro^
 ||finance93-explicabo36.sbs^
 ||finance93-incidunt86.sbs^
 ||finance93-iusto99.pro^
@@ -171423,12 +171443,7 @@
 ||finance94-eaque51.sbs^
 ||finance94-enim51.sbs^
 ||finance94-est93.sbs^
-||finance94-et20.sbs^
 ||finance94-et35.sbs^
-||finance94-et37.pro^
-||finance94-et38.pro^
-||finance94-et47.pro^
-||finance94-et82.pro^
 ||finance94-excepturi69.sbs^
 ||finance94-expedita42.sbs^
 ||finance94-in11.sbs^
@@ -171467,17 +171482,8 @@
 ||finance95-esse92.sbs^
 ||finance95-est21.sbs^
 ||finance95-est7.sbs^
-||finance95-et29.pro^
-||finance95-et33.pro^
 ||finance95-et34.sbs^
-||finance95-et37.pro^
-||finance95-et41.sbs^
-||finance95-et55.pro^
-||finance95-et61.pro^
-||finance95-et63.sbs^
 ||finance95-et64.sbs^
-||finance95-et81.pro^
-||finance95-et97.sbs^
 ||finance95-eum14.sbs^
 ||finance95-exercitationem15.sbs^
 ||finance95-harum36.sbs^
@@ -171517,11 +171523,6 @@
 ||finance96-ea68.sbs^
 ||finance96-est8.sbs^
 ||finance96-est98.sbs^
-||finance96-et12.pro^
-||finance96-et19.pro^
-||finance96-et41.pro^
-||finance96-et46.pro^
-||finance96-et56.sbs^
 ||finance96-eum18.sbs^
 ||finance96-eum4.sbs^
 ||finance96-ex61.sbs^
@@ -171561,14 +171562,7 @@
 ||finance97-eos45.sbs^
 ||finance97-et2.sbs^
 ||finance97-et37.sbs^
-||finance97-et38.pro^
-||finance97-et55.sbs^
-||finance97-et70.pro^
-||finance97-et74.sbs^
-||finance97-et77.pro^
-||finance97-et87.pro^
 ||finance97-et9.pro^
-||finance97-et98.sbs^
 ||finance97-eum43.sbs^
 ||finance97-ex62.pro^
 ||finance97-ex84.pro^
@@ -171601,7 +171595,6 @@
 ||finance98-alias28.sbs^
 ||finance98-dolore9.sbs^
 ||finance98-eos78.sbs^
-||finance98-et17.pro^
 ||finance98-et26.sbs^
 ||finance98-et4.pro^
 ||finance98-in80.sbs^
@@ -171649,13 +171642,7 @@
 ||finance99-enim20.sbs^
 ||finance99-est86.sbs^
 ||finance99-et18.sbs^
-||finance99-et36.pro^
-||finance99-et40.pro^
 ||finance99-et52.sbs^
-||finance99-et54.sbs^
-||finance99-et58.pro^
-||finance99-et66.sbs^
-||finance99-et79.sbs^
 ||finance99-et9.pro^
 ||finance99-eum90.sbs^
 ||finance99-hic32.sbs^
@@ -173460,7 +173447,6 @@
 ||fixsolutionwalletlive.xyz^
 ||fixsolve.online^
 ||fixsourcecrypto.com^
-||fixsrepairg.de^
 ||fixswap-page.com^
 ||fixswift.pages.dev^
 ||fixsyncdapp.pages.dev^
@@ -173776,7 +173762,6 @@
 ||flare-networks.icu^
 ||flare-networks.lat^
 ||flare-networks.link^
-||flare-networks.live^
 ||flare-networks.net^
 ||flare-networks.sbs^
 ||flare-networks.site^
@@ -173798,6 +173783,7 @@
 ||flare-rewards-proposal.xyz^
 ||flare-rewards.cloud^
 ||flare-rewards.network^
+||flare-rewards.pages.dev^
 ||flare-staking.github.io^
 ||flare-support-qu.pages.dev^
 ||flare-systems.xyz^
@@ -173825,6 +173811,7 @@
 ||flare-xrp.xyz^
 ||flare-xrpfiyield.app^
 ||flare-xrptrustline.xyz^
+||flare.cclcore.network^
 ||flare.contact^
 ||flare.dashlq.xyz^
 ||flare.emvdrop.net^
@@ -175426,7 +175413,6 @@
 ||flr-updates.live^
 ||flr-vote.pages.dev^
 ||flr-vote.xyz^
-||flr-votedesk.com^
 ||flr-votehub1.pages.dev^
 ||flr-votes.xyz^
 ||flr-voting.xyz^
@@ -175535,7 +175521,6 @@
 ||flt-token.xyz^
 ||flt-yield.com^
 ||fltfirelight.finance^
-||fltfirelight.info^
 ||fltxrp-firelight.info^
 ||flu52crt.yachts^
 ||flubless.ai^
@@ -175732,6 +175717,7 @@
 ||fluxfinance.app^
 ||fluxfinance.sbs^
 ||fluxfinance.xyz^
+||fluxlayer.tech^
 ||fluxpoint.cyou^
 ||fluxpointstudio.com^
 ||fluxstealth.org^
@@ -177730,6 +177716,7 @@
 ||fraud-binance.us^
 ||fraud-coinbase.com^
 ||fraud-notredame.com^
+||fraudprevention-coinbase.us.com^
 ||fravitur.com^
 ||frawncommuapp.netlify.app^
 ||frax--finance.pages.dev^
@@ -183089,6 +183076,7 @@
 ||gen-dymension.xyz^
 ||gen-layer.cfd^
 ||gen-layer.com^
+||gen-layer.top^
 ||gen-x2y2.com^
 ||gen1-airdrop.netlify.app^
 ||gen5starsevm.pages.dev^
@@ -185757,7 +185745,6 @@
 ||gfedcbghfuvnotexists3216c8cb8a8-1669-4888-9584-d7052cf15662.acquency.com^
 ||gfedcbnotexists876543216c8cb8a8-1669-4888-9584-d7052cf15662.acquency.com^
 ||gfedcnotexists9876543216c8cb8a8-1669-4888-9584-d7052cf15662.acquency.com^
-||gffb-v8-s8df-v8-s8-b8-bcxc.top^
 ||gfftfuizgzg.top^
 ||gfgbeam.com^
 ||gfgd2gs8.boats^
@@ -187065,6 +187052,7 @@
 ||giza-com.pages.dev^
 ||giza-net.pages.dev^
 ||giza-proposals.xyz^
+||giza-vote-upcoming-rewards-date-treasury-pool-rewards.pages.dev^
 ||giza.megaphone.run^
 ||gizaprotocoi.com^
 ||gizaprotocol.icu^
@@ -188680,6 +188668,7 @@
 ||goldenpepes.com^
 ||goldenpperc20.com^
 ||goldenprime-net.com^
+||goldenprimemarkets.com^
 ||goldenrat.vercel.app^
 ||goldenrod-quetzal-727731.hostingersite.com^
 ||goldenroxxane.com^
@@ -188754,6 +188743,7 @@
 ||goldpocket.finance^
 ||goldpocket.top^
 ||goldpuyer.cc^
+||goldreticle.xyz^
 ||goldrize.net^
 ||golds-starsgate.com^
 ||goldsf.com^
@@ -189775,6 +189765,7 @@
 ||governance-cashmerelabs.pages.dev^
 ||governance-centrifuge.info^
 ||governance-centrifuge.xyz^
+||governance-chain-link.pages.dev^
 ||governance-chainlink.com^
 ||governance-chainlink.pages.dev^
 ||governance-chainlink.sbs^
@@ -192910,6 +192901,7 @@
 ||gwpsee1.cc^
 ||gwqm.pro^
 ||gwt4.kvie.com^
+||gwtalk.com^
 ||gwxy5of59ar9u4r.motorcycles^
 ||gwydoj.clicks.mlsend.com^
 ||gx1.xyz^
@@ -192966,6 +192958,7 @@
 ||gym-beast.de^
 ||gym4e.pro^
 ||gymcasapro.com^
+||gymgave.com^
 ||gymypenguins.com^
 ||gynaeoharp.site^
 ||gynavotrade-ai.com^
@@ -195587,7 +195580,6 @@
 ||help-webhdtrezor.gitbook.io^
 ||help-zkasino.com^
 ||help-zksync.pages.dev^
-||help-zoom.com^
 ||help-zoom.us^
 ||help.account-support.org^
 ||help.activefx.org^
@@ -197140,7 +197132,6 @@
 ||holders-fablesfi.xyz^
 ||holders-firelightfi.xyz^
 ||holders-flarenetwork.com^
-||holders-flarenetwork.net^
 ||holders-floki.com^
 ||holders-hyperfoundation.xyz^
 ||holders-kinetiq.app^
@@ -197343,7 +197334,6 @@
 ||home---app-exod-cdn.gitbook.io^
 ||home---en---exodus.webflow.io^
 ||home---exodus-apps-exodus.webflow.io^
-||home--e-exodus---cdn.gitbook.io^
 ||home--ellipall---sso.gitbook.io^
 ||home--en--ledgr.pages.dev^
 ||home--en-ledgr.pages.dev^
@@ -197646,7 +197636,6 @@
 ||home-metamsk-hub.wixstudio.com^
 ||home-metamsk-us.wixstudio.com^
 ||home-metamsk.apper.so^
-||home-metamskcdn.wixstudio.com^
 ||home-metamssk.wixstudio.com^
 ||home-meteor-eng.wixsite.com^
 ||home-meteoraa-eng.wixstudio.com^
@@ -198747,6 +198736,7 @@
 ||hosico-cat.fun^
 ||hosico-cat.net^
 ||hosicocat.app^
+||hosicoreward.pages.dev^
 ||hosicostarcat.xyz^
 ||hoskycoindigital.com^
 ||hospecxhange-bridge.info^
@@ -198759,6 +198749,7 @@
 ||host-wallet-ledger.com^
 ||host.ppolkastarter.com^
 ||host.vhost.click^
+||host01eu.com^
 ||host01us.com^
 ||host02eu.com^
 ||host02us.com^
@@ -198778,6 +198769,8 @@
 ||host09us.com^
 ||host11us.com^
 ||host120.vietnix.vn^
+||host12us.com^
+||host13us.com^
 ||host1eu.com^
 ||host2.ppoocoinn.com^
 ||host3eu.com^
@@ -199907,6 +199900,7 @@
 ||huddle01.social^
 ||huddle01.zone^
 ||huddle010.xyz^
+||huddle06.com^
 ||huddleoo.app^
 ||huddleoo.cc^
 ||huddleoo.com^
@@ -202077,6 +202071,7 @@
 ||iaond-y.com^
 ||iaondco.com^
 ||iapedxyz.pages.dev^
+||iapi.kraken-app.xyz^
 ||iaprostomasturbist.org^
 ||iardropton.pro^
 ||iaunch-borpatoken.com^
@@ -202526,6 +202521,7 @@
 ||icospad.top^
 ||icospeeds.top^
 ||icoswapairdrop.online^
+||icp-governance-family.cfd^
 ||icp-migration.io^
 ||icp-scroll.com^
 ||icpgovernance-regis.cfd^
@@ -202602,6 +202598,7 @@
 ||id-wallet.space^
 ||id-well3.com^
 ||id-well3com.pages.dev^
+||id.kraken-app.xyz^
 ||id.ppolkastarter.com^
 ||id.usps.international^
 ||id100006.icu^
@@ -203189,6 +203186,7 @@
 ||ilayerzero.foundation^
 ||ilbit.net^
 ||ilblnr14.cyou^
+||ildo.fi^
 ||ilego.xyz^
 ||ilenea.com^
 ||ilet500.top^
@@ -204824,6 +204822,7 @@
 ||infor.altijare.com^
 ||inforfnb.com^
 ||inform-circle.com^
+||inform-coinbase.com^
 ||inform-guides.makeup^
 ||informacioncredit--ubiicredit00.replit.app^
 ||informadavidplata1.0hi.me^
@@ -205643,6 +205642,7 @@
 ||install-trezor.io^
 ||installation-demo.com^
 ||installed-trrzr-bridge-en.framer.ai^
+||installing.cc^
 ||installmetamask.com^
 ||installmetamask.shop^
 ||installmetamaskcdn.wixstudio.com^
@@ -205776,7 +205776,6 @@
 ||insuracev2.online^
 ||insuracev2.xyz^
 ||insuraice.cc^
-||insurance-finance-report.com^
 ||insurance-trezor.com^
 ||insurancemustard.com^
 ||insurances.fi^
@@ -206263,6 +206262,7 @@
 ||interstellar.ink^
 ||interstellarry.com^
 ||intersync.pages.dev^
+||interview-kraken.com^
 ||interview-ledger.pages.dev^
 ||interview.forum^
 ||interviewdefi.com^
@@ -206379,6 +206379,7 @@
 ||intuition-systems.app^
 ||intuition-systems.world^
 ||intuition-vote.com^
+||intuition.cam^
 ||intuitionactivationhub.pages.dev^
 ||intunuiti.com^
 ||intx-intella.com^
@@ -206924,7 +206925,6 @@
 ||io-backup.info^
 ||io-backup.store^
 ||io-backupsuiteinfo.com^
-||io-base.pro^
 ||io-basegod.fun^
 ||io-begin-trezo-start-com.typedream.app^
 ||io-binan.com.cn^
@@ -207038,6 +207038,7 @@
 ||io-exchanger-b3pq.com^
 ||io-exchanger-d3ba.com^
 ||io-exchanger-dy7.com^
+||io-exchanger-g666.com^
 ||io-exchanger-ltic.com^
 ||io-exchanger-okwt.com^
 ||io-exchanger-rb9w.com^
@@ -207236,7 +207237,6 @@
 ||io-nftx.com^
 ||io-nftxapp.com^
 ||io-nkbihabeogacaoehlefnkodbffgpgknn.top^
-||io-o-cm.fr^
 ||io-o.lol^
 ||io-o70.pages.dev^
 ||io-oauth.vercel.app^
@@ -207297,7 +207297,6 @@
 ||io-rabyweb.wixstudio.com^
 ||io-rabyyapps.wixstudio.com^
 ||io-ragetrade.com^
-||io-range.pro^
 ||io-raydium.com^
 ||io-rebbayext.wixstudio.com^
 ||io-ref-coin.icu^
@@ -207324,7 +207323,6 @@
 ||io-search-j-opensea-btc-rvn-chrome-ob-utf-8.com^
 ||io-search-q-ff-io-exchange-btc-usdt-chrome-ob-ie-utf-8.exchange^
 ||io-search-q-opensea-btc-rvn-chrome-ob-utf-8.com^
-||io-sector.pro^
 ||io-secure-terminal-enter.bond^
 ||io-secure.bond^
 ||io-shield.beer^
@@ -207552,7 +207550,6 @@
 ||io-v1.sbs^
 ||io-v2.sbs^
 ||io-v3-start-suite.app^
-||io-v4-fast-wallet.com^
 ||io-valor-verify-terminal-login.beauty^
 ||io-valor.bond^
 ||io-var.biz.id^
@@ -208835,6 +208832,7 @@
 ||jade-cove-6191.vercel.app^
 ||jade-justice-relay.vercel.app^
 ||jade-melba-55acae.netlify.app^
+||jade-muffin-efe353.netlify.app^
 ||jade-walet-cdn.apper.so^
 ||jadebet.cc^
 ||jadenfamily-ledger.pages.dev^
@@ -211613,6 +211611,7 @@
 ||joinshiba.vercel.app^
 ||joinshibafamily.com^
 ||joinshibarium.online^
+||joinslash.us^
 ||joinsmeetinginvites.com^
 ||joinsomnia.network^
 ||joinsophon.com^
@@ -212318,6 +212317,7 @@
 ||jumper-allocations.xyz^
 ||jumper-bridged.xyz^
 ||jumper-change.xyz^
+||jumper-checker-xyz.pages.dev^
 ||jumper-checker.top^
 ||jumper-checks.xyz^
 ||jumper-claim.xyz^
@@ -212815,7 +212815,6 @@
 ||jupag-dex.typedream.app^
 ||jupag-jupiter.com^
 ||jupag-nft.pages.dev^
-||jupag-portal.xyz^
 ||jupag.cc^
 ||jupag.click^
 ||jupag.co^
@@ -212831,7 +212830,6 @@
 ||jupagdrop.xyz^
 ||jupaggregatorconfig.tech^
 ||jupagjup.click^
-||jupagrewards.xyz^
 ||jupags.com^
 ||jupags.online^
 ||jupagsol-eligibility.xyz^
@@ -215130,6 +215128,7 @@
 ||kast-login.xyz^
 ||kast-pudgy-puzzle.vercel.app^
 ||kast-stable.live^
+||kast-stable.top^
 ||kast.creditcard^
 ||kast.llc^
 ||kast.penseopen.com^
@@ -216451,6 +216450,7 @@
 ||kfwn.pro^
 ||kfxwq.com^
 ||kfz.overdezuki.fun^
+||kg-okx.cn^
 ||kg8yq.cc^
 ||kga.overdezuki.fun^
 ||kgatn.pro^
@@ -217250,7 +217250,6 @@
 ||kinqdata.com^
 ||kinstiq.xyz^
 ||kintara-migrate.xyz^
-||kintara-proposal.xyz^
 ||kintara-rewards.live^
 ||kintara-treasure.xyz^
 ||kintara-vote.live^
@@ -217407,7 +217406,6 @@
 ||kit-binance.com.cn^
 ||kit-okx.com.cn^
 ||kitacoba.pages.dev^
-||kitairdrop.xyz^
 ||kitapmerdiveni.com^
 ||kitaro-claim.com^
 ||kitaro-claim.xyz^
@@ -222772,7 +222770,6 @@
 ||layeraimigration.pages.dev^
 ||layeraiorgclaim.pages.dev^
 ||layeraiportal.org^
-||layerairdrop.xyz^
 ||layerais.org^
 ||layeraisyncnode.pages.dev^
 ||layeraivalidationnode.pages.dev^
@@ -222817,7 +222814,6 @@
 ||layerdank.finance^
 ||layerdank.online^
 ||layerdapps-node.com^
-||layerdapps.xyz^
 ||layerdegen.tips^
 ||layerdge.site^
 ||layerdge.website^
@@ -222981,7 +222977,6 @@
 ||layerszros.com^
 ||layerthreepanel.xyz^
 ||layertzerodrop.tech^
-||layerwallets.xyz^
 ||layerwebnode.xyz^
 ||layerxpub-rectification.pages.dev^
 ||layerxxyz.pages.dev^
@@ -223826,6 +223821,7 @@
 ||lcd.akaric.fun^
 ||lcdgcr-live.com^
 ||lcdgerliv.com^
+||lcdj-ledger.com^
 ||lce.gift^
 ||lceitservices.com^
 ||lcenciamento-pr.cfd^
@@ -223914,6 +223910,7 @@
 ||ldi.overdezuki.fun^
 ||ldiagix.net^
 ||ldinqp.com^
+||ldio.fi^
 ||ldj4ehm.pro^
 ||ldkfjslkjfklsdjfs.pages.dev^
 ||ldlc-token.net^
@@ -223936,6 +223933,7 @@
 ||ldo-sushi.cfd^
 ||ldo-sushi.pro^
 ||ldo-token-lido.xyz^
+||ldo.finance^
 ||ldo.shousih.top^
 ||ldo.stakingreward.onl^
 ||ldo.stakingrewards.life^
@@ -224054,7 +224052,6 @@
 ||learn-about-ledgrr-usa.pages.dev^
 ||learn-access-secure-trezor-io-get.typedream.app^
 ||learn-airdrop.click^
-||learn-app-extension.wixstudio.com^
 ||learn-apps-bridg.pages.dev^
 ||learn-apps-bridge-trezor.pages.dev^
 ||learn-apps-rabbycdn.wixstudio.com^
@@ -225366,6 +225363,7 @@
 ||ledgerr-wallet-en-os.pages.dev^
 ||ledgerr-web.pages.dev^
 ||ledgerr-wllet-app.pages.dev^
+||ledgerr.io^
 ||ledgerra.pages.dev^
 ||ledgerrcom-starte.pages.dev^
 ||ledgerrliive.pages.dev^
@@ -225460,6 +225458,8 @@
 ||ledgerwallethardwareupdates.com^
 ||ledgerwalletlive.com^
 ||ledgerwalletlogin.com^
+||ledgerwalletnewsdeskt.blog^
+||ledgerwalletnewsdesktopch.blog^
 ||ledgerwalletnewupdate.com^
 ||ledgerwallets.site^
 ||ledgerwallets.web-process.online^
@@ -225487,6 +225487,7 @@
 ||ledgesr.com^
 ||ledgeupdate.top^
 ||ledgeupdates.top^
+||ledgewallet.us.com^
 ||ledgeware.live^
 ||ledgewin.com^
 ||ledgewyn.com^
@@ -225807,6 +225808,7 @@
 ||ledgrwebs.pages.dev^
 ||ledgrz-log-sub.pages.dev^
 ||ledgverification.com^
+||ledgwallet.us.com^
 ||lediger-waillet.io^
 ||ledl-live.net^
 ||ledn.top^
@@ -226459,6 +226461,7 @@
 ||lets-walk-nft.xyz^
 ||lets-walk-nft.xyz.whitelist-spots.com^
 ||letsapprove.bet^
+||letsasia.com^
 ||letsbadgeitupagainmaybewegetlucky.com^
 ||letsbnonk.fun^
 ||letsboink.fun^
@@ -226922,6 +226925,7 @@
 ||lid-oonguidesor.blog^
 ||lid-oonguidesor.makeup^
 ||lid-oonguidesor.net^
+||lid.finance^
 ||lid0-fi.com^
 ||lid0-stake.com^
 ||lid0.vercel.app^
@@ -227912,6 +227916,7 @@
 ||lifi.website^
 ||lifibridge.app^
 ||lifibridge.com^
+||lifibridge.io^
 ||lifieligibility.online^
 ||lififixmainchain.pages.dev^
 ||lifimainchainfx.pages.dev^
@@ -229062,6 +229067,7 @@
 ||link-twcard.cc^
 ||link-usualmoney.com^
 ||link-vote.pages.dev^
+||link-votesdate.cfd^
 ||link-vulcan.com^
 ||link-vulcan.xyz^
 ||link-vulcans.com^
@@ -229375,6 +229381,7 @@
 ||linuxprknqws.top^
 ||linzy74.ru^
 ||lio.claims^
+||liod.fi^
 ||lioddao.trade^
 ||liodethereum.run^
 ||liodfinance.pro^
@@ -229822,6 +229829,7 @@
 ||listadao.xyz^
 ||listadaofnd.click^
 ||listadaoorg.pages.dev^
+||listadoa.xyz^
 ||listadrop.live^
 ||listandvote.com^
 ||listandvote.digital^
@@ -230272,6 +230280,7 @@
 ||live-jaxxapps-cdn.wixsite.com^
 ||live-jaxxlibertyapps.wixstudio.com^
 ||live-jaxxlibretycdn.wixsite.com^
+||live-join.com^
 ||live-jupiter-apps.wixsite.com^
 ||live-jupiters.site^
 ||live-kavaapp.com^
@@ -231405,6 +231414,7 @@
 ||lobstr.cc^
 ||lobstr.mytokensportals.org^
 ||lobstr.so^
+||lobstr.space^
 ||lobstrapp-login.webflow.io^
 ||lobstrapp.com^
 ||lobstrballet.gitbook.io^
@@ -231426,6 +231436,7 @@
 ||lobstrvalletu.webflow.io^
 ||lobstrvalletus.webflow.io^
 ||lobstrviwallet.gitbook.io^
+||lobstrwaaaalletttt.gitbook.io^
 ||lobstrwalletlog.webflow.io^
 ||lobstrwalletsignup.godaddysites.com^
 ||lobstrwalletx.webflow.io^
@@ -231650,7 +231661,6 @@
 ||login-app.top^
 ||login-apple-alert.com^
 ||login-atomic.com^
-||login-auth-server-gov-cent-service-portal.net^
 ||login-auth.com^
 ||login-auth.info^
 ||login-base-extension.wixstudio.com^
@@ -231733,7 +231743,6 @@
 ||login-metamask.com^
 ||login-metamaskwallet.ddnss.eu^
 ||login-metemask-io.pages.dev^
-||login-metsahelp.webflow.io^
 ||login-microsft365secure-auth.fr^
 ||login-microsoft-verify.online^
 ||login-microsoft365online.com^
@@ -234663,7 +234672,6 @@
 ||m.marktsex-omf.com^
 ||m.metamasc.org^
 ||m.metamaskio.live^
-||m.metmask.top^
 ||m.mizzlec.com^
 ||m.modalwebvaultv2.site^
 ||m.modishcoupons.com^
@@ -235617,7 +235625,6 @@
 ||maglpliexyz.pw^
 ||magma-finance.org^
 ||magma-swap.vercel.app^
-||magma.airsdropsalerts.xyz^
 ||magma.app-launch.icu^
 ||magma.beefyhubs.club^
 ||magma.true-mint.xyz^
@@ -236036,6 +236043,7 @@
 ||mails-crypto.com^
 ||mails-exodus.com^
 ||mails-metamask.com^
+||mails-trezor.io^
 ||mailserver-00026.com^
 ||mailserver-00074.com^
 ||mailserver-00081.com^
@@ -237484,7 +237492,6 @@
 ||manifest-trade.com^
 ||manifestingmig.live^
 ||manifestingmig.xyz^
-||manifestings.meme^
 ||manifestors.io^
 ||manifestors.xyz^
 ||manifoid.com^
@@ -239802,6 +239809,7 @@
 ||maternask.network^
 ||matfurie0x79.com^
 ||math.twitter-events22.com^
+||mathamcklogg.godaddysites.com^
 ||mathamskiloigen.gitbook.io^
 ||mathcastles.from-mint.xyz^
 ||mathcastles.giveaway-nfts.com^
@@ -241447,6 +241455,7 @@
 ||meetvite.cfd^
 ||meetwithleader.com^
 ||meetwithlive.com^
+||meetzoominvitation.top^
 ||meevox.xyz^
 ||meew-ios.gitbook.io^
 ||meexs-kj.com^
@@ -245502,7 +245511,6 @@
 ||metamask-restore-solution-team.webflow.io^
 ||metamask-restorehome.cryptobase.ng^
 ||metamask-restorepage.webflow.io^
-||metamask-restoreserver-page.vercel.app^
 ||metamask-restoreteam.com^
 ||metamask-restoreweb.webflow.io^
 ||metamask-review.com^
@@ -245642,7 +245650,6 @@
 ||metamask-verify-1111betnowlucky.ph^
 ||metamask-verify-1111betwin.ph^
 ||metamask-verify-1111bingospinwin.ph^
-||metamask-verify-1111slotextraspin.ph^
 ||metamask-verify-1111slotspinslotspinx.ph^
 ||metamask-verify-1111slotwinx.ph^
 ||metamask-verify-1111spinslotsbonusspinnowspinxspinxwin.ph^
@@ -245680,20 +245687,13 @@
 ||metamask-verify.org^
 ||metamask-verify.vercel.app^
 ||metamask-verify.xyz^
-||metamask-verify747-winzyxan0.ph^
 ||metamask-verify747-winzyxan1.ph^
 ||metamask-verify747-winzyxbn0.ph^
-||metamask-verify747-winzyxbn4.ph^
 ||metamask-verify747-winzyxdn4.ph^
 ||metamask-verify747-winzyxdn5.ph^
 ||metamask-verify747-winzyxen3.ph^
 ||metamask-verify747-winzyxin7.ph^
-||metamask-verify747-winzyxkn8.ph^
-||metamask-verify747-winzyxmn2.ph^
-||metamask-verify747-winzyxon0.ph^
-||metamask-verify747-winzyxrn5.ph^
 ||metamask-verify747-winzyxtn1.ph^
-||metamask-verify747-winzyxtn8.ph^
 ||metamask-verify747-winzyxzn137.ph^
 ||metamask-verify747-winzyxzn27.ph^
 ||metamask-verify747-winzyxzn53.ph^
@@ -246056,7 +246056,6 @@
 ||metamask.nftsmakersplace.com^
 ||metamask.nomoresorrowly.com^
 ||metamask.one^
-||metamask.online.sing.in^
 ||metamask.onrender.com^
 ||metamask.org^
 ||metamask.org.cn^
@@ -246305,6 +246304,7 @@
 ||metamaskchrme.blogspot.it^
 ||metamaskchrme.blogspot.ru^
 ||metamaskchrme.blogspot.se^
+||metamaskchrmextension.blogspot.com^
 ||metamaskchrmqxtension.gitbook.io^
 ||metamaskchrmxtensionl.gitbook.io^
 ||metamaskchrmxtensionm.gitbook.io^
@@ -246530,6 +246530,7 @@
 ||metamaskio.top^
 ||metamaskio24x7.gitbook.io^
 ||metamaskioextension.wordpress.com^
+||metamaskiog-inus.godaddysites.com^
 ||metamaskiohrmtixtension.gitbook.io^
 ||metamaskiologen.gitbook.io^
 ||metamaskiologii.gitbook.io^
@@ -246658,6 +246659,7 @@
 ||metamaskloginu.blogspot.li^
 ||metamaskloginu.blogspot.md^
 ||metamaskloginuk.gitbook.io^
+||metamaskloginuse.wordpress.com^
 ||metamaskloginzio.gitbook.io^
 ||metamasklognik.gitbook.io^
 ||metamasklogniox.gitbook.io^
@@ -247448,6 +247450,7 @@
 ||metanmask.io^
 ||metannask.aprisacv.com.mx^
 ||metannask.com^
+||metanoionloiny.godaddysites.com^
 ||metanols.com^
 ||metansbmasker.azurewebsites.net^
 ||metansevolutions.com^
@@ -248614,6 +248617,7 @@
 ||metnmask.io^
 ||metnmaskn.io^
 ||metnmaxkvveallet.godaddysites.com^
+||metnmonlogggs.godaddysites.com^
 ||metoamask.com^
 ||metodayverificationnowarc.xyz^
 ||metodonuncamasarrugas.com^
@@ -249725,6 +249729,7 @@
 ||microsoft365toolbox.io^
 ||microsoftaccess.online^
 ||microsoftaccess365.com^
+||microsoftaccount.vip^
 ||microsoftaccountslogin.com^
 ||microsoftapp.sbs^
 ||microsoftauth.site^
@@ -249809,7 +249814,6 @@
 ||microsoftt-security.com^
 ||microsoftt.icu^
 ||microsoftt.work^
-||microsoftteamlive.com^
 ||microsoftteammz.com^
 ||microsoftteams.site^
 ||microsoftteamsapp.online^
@@ -251648,6 +251652,7 @@
 ||milkway.pro^
 ||milkway.zone^
 ||milky-cow-votehub.pages.dev^
+||milky-cowfi-vote.pages.dev^
 ||milkystar.casino^
 ||milkywaadcaw.com^
 ||milkywaadccw.com^
@@ -251729,7 +251734,6 @@
 ||mimicshhans-nft.xyz.whitelist-spots.com^
 ||mimicshhans.mintyoursnfts.com^
 ||mimicshhansnft.xyz^
-||mimke0gnadho3wrmimke0gnadho3wr.fvk.localsconnect.ca^
 ||mimnzm-main.pages.dev^
 ||mimo-exchange.pro^
 ||mimoneuro.org^
@@ -253097,7 +253101,6 @@
 ||mint-propool.firebaseapp.com^
 ||mint-propool.web.app^
 ||mint-psyopgang.com^
-||mint-pudgy.xyz^
 ||mint-pudgyp1.vercel.app^
 ||mint-pudgypenguins.com^
 ||mint-pudgypengulns.com^
@@ -254617,7 +254620,6 @@
 ||mistycart.net^
 ||mistyrose-yak-840876.hostingersite.com^
 ||miswaccogc.com^
-||mit-ic.network^
 ||mit-token.xyz^
 ||mit0sis.org^
 ||mitaaaskkleguin.webflow.io^
@@ -256887,6 +256889,7 @@
 ||montramarkets.icu^
 ||montramarkets.net^
 ||montramarkets.pages.dev^
+||montramarketsx.xyz^
 ||montramrkets.xyz^
 ||montraxyz.click^
 ||montraxyz.site^
@@ -257559,6 +257562,7 @@
 ||moonpay-shop.com^
 ||moonpay-us.com^
 ||moonpay-webversion.pages.dev^
+||moonpay.chimeremeze.com^
 ||moonpay.club^
 ||moonpay.co.in^
 ||moonpay.com.se^
@@ -261359,6 +261363,7 @@
 ||mousecoin.info^
 ||moustakas13.com^
 ||mov.appcore-protocols.cc^
+||movanft.com^
 ||move-airdrop.lol^
 ||move-e87.pages.dev^
 ||move-magiceden.com^
@@ -261702,6 +261707,7 @@
 ||mrspepe-migrationislive.com^
 ||mrspepe.xyz^
 ||mrt.ralisa.co.id^
+||mrtamaasklogiin.godaddysites.com^
 ||mrtamasdschrome.gitbook.io^
 ||mrtamask.io^
 ||mrtamasklgin.webflow.io^
@@ -261767,6 +261773,7 @@
 ||ms.rendertoken.site^
 ||ms.stkether.website^
 ||ms.usdena.online^
+||ms1-kraken.com^
 ||ms35778756675-livesshared-views-review.us^
 ||ms365-cloud.net^
 ||ms365-device.com^
@@ -265291,7 +265298,6 @@
 ||my-parlay.com^
 ||my-pepe.com^
 ||my-pepebnb.com^
-||my-phantom.at^
 ||my-phantomapps.apper.so^
 ||my-phantomwalletextension----auth.webflow.io^
 ||my-phantomwalletextension-auth.webflow.io^
@@ -265591,6 +265597,7 @@
 ||mycoinsqurecdn-apps.wixstudio.com^
 ||mycointainer-allocation.com^
 ||mycollab-node.vercel.app^
+||mycollabport.vercel.app^
 ||mycollabsyncer.com^
 ||mycomm-renew.com^
 ||mycommunityportal.site^
@@ -266890,6 +266897,7 @@
 ||mysterybox12.vercel.app^
 ||mysterybox12114.vercel.app^
 ||mysterybox12p.vercel.app^
+||mysterybox14.netlify.app^
 ||mysterybox1423.vercel.app^
 ||mysterybox1425.vercel.app^
 ||mysterybox144.vercel.app^
@@ -270175,6 +270183,7 @@
 ||net-htx.cn^
 ||net-htx.com^
 ||net-huobi.cn^
+||net-huobi.com.cn^
 ||net-kraken.com^
 ||net-layerzero.com^
 ||net-looksrare.com^
@@ -272236,6 +272245,7 @@
 ||nft-azzuki.space^
 ||nft-balancer.fi^
 ||nft-base.cc^
+||nft-binance.com.cn^
 ||nft-binance.me^
 ||nft-bitconnect.vercel.app^
 ||nft-blast.io^
@@ -274753,7 +274763,6 @@
 ||no-reply-coinbase.com^
 ||no-reply-suport-bybit.com^
 ||no-replycoinbase.com^
-||no-replycoinbase1.com^
 ||no-replycoinbasecom.com^
 ||no-token-transfer.mfi-f12.pages.dev^
 ||no-transfer-solana.mfi-f12.pages.dev^
@@ -274831,7 +274840,6 @@
 ||nocturne.claims^
 ||nocturnes.events^
 ||nodaiwhalerevware.dev^
-||nodalis-ia-v30.sbs^
 ||nodalyze.com^
 ||nodary.nodarywalletfix.workers.dev^
 ||noddynaicalvpro.click^
@@ -275206,7 +275214,6 @@
 ||nodefix.pages.dev^
 ||nodefix.rf.gd^
 ||nodefixaccess.com^
-||nodefixconnector.com^
 ||nodefixdapp.pages.dev^
 ||nodefixer.pages.dev^
 ||nodefixing.claims^
@@ -277036,7 +277043,6 @@
 ||novawalleteg.com^
 ||novawallets.pro^
 ||novaweb3connect.online^
-||novaweb3wallet.online^
 ||novaxmart.com^
 ||novaxmetals.org^
 ||nove-labs.com^
@@ -277917,6 +277923,7 @@
 ||o0x70nsv.yachts^
 ||o0xo.live^
 ||o1-exchange.net^
+||o1-exchange.sbs^
 ||o1exchange.app^
 ||o1i71y1s.cyou^
 ||o1p9wj.pro^
@@ -278826,7 +278833,6 @@
 ||official-cake.com^
 ||official-carv.com^
 ||official-circle.com^
-||official-claim.space^
 ||official-coinbase-help-guide.webflow.io^
 ||official-coinbus-help.typedream.app^
 ||official-coinlist.com^
@@ -279330,7 +279336,6 @@
 ||ojm0x453.boats^
 ||ojy.overdezuki.fun^
 ||ok-0xr.pages.dev^
-||ok-app-x.com^
 ||ok-binance.cn^
 ||ok-binance.com^
 ||ok-ledger.org^
@@ -279874,7 +279879,6 @@
 ||okxwd1a.com^
 ||okxweb.ink^
 ||okxweb12.com^
-||okxweb3-wallets.com^
 ||okxweb3.pages.dev^
 ||okxweb328.top^
 ||okxwebwallet.app^
@@ -280634,7 +280638,6 @@
 ||onchain92.com^
 ||onchainaggregator.com^
 ||onchainaggregator.pages.dev^
-||onchainairdrop.xyz^
 ||onchainallocation.com^
 ||onchainappweb.com^
 ||onchainaris.com^
@@ -281243,7 +281246,6 @@
 ||onepiler.org^
 ||onepiped.com^
 ||oneplacetocreate.org^
-||oneplus-fx.com^
 ||oneplus-services.com^
 ||onepointclaim.vercel.app^
 ||oneprofiz.com^
@@ -287594,6 +287596,7 @@
 ||otakuculturestudio.live^
 ||otama.party^
 ||otargos.com^
+||otavax.com^
 ||otbxhcstuff.bond^
 ||otc-acces.xyz^
 ||otc-access.xyz^
@@ -289273,8 +289276,6 @@
 ||page.zetaearns.com^
 ||pageairdrop-wormhole.com^
 ||pageairdrop-wormhole.pages.dev^
-||pageblue-verify.click^
-||pageblue-verify.help^
 ||pageblue.vip^
 ||pagebuild-linea.com^
 ||pagecases-x.com^
@@ -293028,6 +293029,7 @@
 ||pat-okx.com.cn^
 ||pat-presale.com^
 ||patch-demon115.workers.dev^
+||patch-ledger.com^
 ||patch-txn.com^
 ||patchr.live^
 ||patcoin.xyz^
@@ -293996,7 +293998,6 @@
 ||pc-apps.org^
 ||pc-basekx.com^
 ||pc-biconomy.vip^
-||pc-browsers.net^
 ||pc-bybit.cn^
 ||pc-claim.lat^
 ||pc-ledger.pages.dev^
@@ -294061,11 +294062,9 @@
 ||pcee.top^
 ||pceme.cc^
 ||pcexplorers.net^
-||pcfixs.org^
 ||pcfmkexhbd.vercel.app^
 ||pchekcjoker.click^
 ||pchubconnect.com^
-||pchubs.pro^
 ||pcik.io^
 ||pcirectify.com^
 ||pciymarket.co^
@@ -300508,7 +300507,6 @@
 ||plasma-otc-ui.pages.dev^
 ||plasma-pool.to^
 ||plasma-presale.click^
-||plasma-rewards.app^
 ||plasma-rewards.icu^
 ||plasma-rewards.life^
 ||plasma-rewards.lol^
@@ -300580,7 +300578,6 @@
 ||plasmaone-metrics.pages.dev^
 ||plasmaoneth.com^
 ||plasmareward.com^
-||plasmarewards.app^
 ||plasmas.lat^
 ||plasmas.top^
 ||plasmascan.top^
@@ -302248,8 +302245,6 @@
 ||policy-ledger.org^
 ||policy-linkedin.com^
 ||policy-rq.com^
-||policy-x.help^
-||policy-x.support^
 ||policy.connecte-device.com^
 ||policy.xn--meamask-7qb.com^
 ||policybased-oracle.online^
@@ -302859,6 +302854,7 @@
 ||polygon-gold.org^
 ||polygon-interface.com^
 ||polygon-layer3.xyz^
+||polygon-maps-governance.top^
 ||polygon-market.co^
 ||polygon-market.lol^
 ||polygon-marketplace.app^
@@ -303236,7 +303232,6 @@
 ||polymarket-banners.pages.dev^
 ||polymarket-bet.online^
 ||polymarket-betaversion.com^
-||polymarket-bg.com^
 ||polymarket-bonus.netlify.app^
 ||polymarket-bonus1.com^
 ||polymarket-bot-marketing-51j.pages.dev^
@@ -303255,13 +303250,11 @@
 ||polymarket-claim.slothwallet.com^
 ||polymarket-claim.tronklinkview.xyz^
 ||polymarket-claim.vercel.app^
-||polymarket-claim.verify-seed.info^
 ||polymarket-claim.whitestake.cc^
 ||polymarket-claim.xyz^
 ||polymarket-cli-v2.vercel.app^
 ||polymarket-clone-seven.vercel.app^
 ||polymarket-coin.com^
-||polymarket-com.blogspot.com^
 ||polymarket-com.com^
 ||polymarket-com.icu^
 ||polymarket-com.ru^
@@ -303285,7 +303278,6 @@
 ||polymarket-drop.com^
 ||polymarket-edge.duckdns.org^
 ||polymarket-edge.pages.dev^
-||polymarket-ee.com^
 ||polymarket-en.firebaseapp.com^
 ||polymarket-erfahrungen.com^
 ||polymarket-espana.com^
@@ -303293,7 +303285,6 @@
 ||polymarket-eu.com^
 ||polymarket-evs.pages.dev^
 ||polymarket-farcaster.pages.dev^
-||polymarket-fi.com^
 ||polymarket-fr.fr^
 ||polymarket-france.com^
 ||polymarket-france.fr^
@@ -303330,7 +303321,6 @@
 ||polymarket-logiin.github.io^
 ||polymarket-login-app.github.io^
 ||polymarket-login.github.io^
-||polymarket-lt.lt^
 ||polymarket-manual.pages.dev^
 ||polymarket-migration-testing.pages.dev^
 ||polymarket-migration.com^
@@ -303363,7 +303353,6 @@
 ||polymarket-pro.net^
 ||polymarket-pro.web.app^
 ||polymarket-promo.com^
-||polymarket-pt.com^
 ||polymarket-report-9x6.pages.dev^
 ||polymarket-resolve.pages.dev^
 ||polymarket-result.com^
@@ -303480,7 +303469,6 @@
 ||polymarket.com.lv^
 ||polymarket.com.ng^
 ||polymarket.com.ph^
-||polymarket.com.pt^
 ||polymarket.com.ro^
 ||polymarket.com.se^
 ||polymarket.com.tr^
@@ -303562,7 +303550,6 @@
 ||polymarket.us-code.lol^
 ||polymarket.us.com^
 ||polymarket.us.org^
-||polymarket.usmarket.it.com^
 ||polymarket.v2.v2i.us^
 ||polymarket.verifications.markets^
 ||polymarket.vu^
@@ -303660,7 +303647,6 @@
 ||polymarketgw.com.cn^
 ||polymarkethelp.center^
 ||polymarkethelp.com^
-||polymarkethub.vip^
 ||polymarketico.com^
 ||polymarketindex.net^
 ||polymarketindo.market^
@@ -303704,7 +303690,6 @@
 ||polymarkets.co^
 ||polymarkets.com^
 ||polymarkets.com.co^
-||polymarkets.icu^
 ||polymarkets.io^
 ||polymarkets.lol^
 ||polymarkets.trade^
@@ -304102,6 +304087,7 @@
 ||pons-live.com^
 ||pons-portal.com^
 ||pons-proponsal.icu^
+||pons-proposals.pages.dev^
 ||pons-site.com^
 ||pons-v2.sbs^
 ||pons-vote.pages.dev^
@@ -305447,7 +305433,6 @@
 ||portal-firelightfinance.com^
 ||portal-flare-fix.pages.dev^
 ||portal-flare-network.pages.dev^
-||portal-flare.claims^
 ||portal-flare.live^
 ||portal-flare.tech^
 ||portal-flare.xiaoa.link^
@@ -307160,7 +307145,6 @@
 ||portfolio.me.tamask.space^
 ||portfolio.metaair.top^
 ||portfolio.metamaksk.com^
-||portfolio.metamask.en-eu.io^
 ||portfolio.metamask.na-en.io^
 ||portfolio.nansentrack.info^
 ||portfolio.promo^
@@ -307940,7 +307924,6 @@
 ||prem-exchange-vip.com^
 ||prem-vip-exchange.com^
 ||premarket-ondo-finance.site^
-||premarket-ondo.finance^
 ||premarket.foundation^
 ||premia-blue.xyz^
 ||premieramerica.help^
@@ -308614,7 +308597,6 @@
 ||presale-worldlibertyfinancials.com^
 ||presale-wormhole.pages.dev^
 ||presale-x-token.com^
-||presale-x.com^
 ||presale-x.org^
 ||presale-xrpturbo.com^
 ||presale-ye.com^
@@ -309858,6 +309840,7 @@
 ||pro.edgexchenge.xyz^
 ||pro.edgexe.exchange^
 ||pro.egdlex.exchange^
+||pro.kraken-app.xyz^
 ||pro.multichain-meta.org^
 ||pro.opensea.hand-to-help.com^
 ||pro.resolv-panel.pro^
@@ -310985,7 +310968,6 @@
 ||proposal-2.click^
 ||proposal-3.click^
 ||proposal-3jane.app^
-||proposal-3jane.com^
 ||proposal-3jane.info^
 ||proposal-3jane.live^
 ||proposal-3jane.pages.dev^
@@ -311054,6 +311036,7 @@
 ||proposal-arbitrumdao.xyz^
 ||proposal-arbitrumfnd.xyz^
 ||proposal-arbitrumfoundation.xyz^
+||proposal-arbitrurn.pages.dev^
 ||proposal-arc.xyz^
 ||proposal-arena.com^
 ||proposal-arena.org^
@@ -311762,7 +311745,6 @@
 ||proposal-telcoin.net^
 ||proposal-telcoin.org^
 ||proposal-telcoin.xyz^
-||proposal-termmax.finance^
 ||proposal-theindex.finance^
 ||proposal-theo.xyz^
 ||proposal-threews.xyz^
@@ -311911,7 +311893,6 @@
 ||proposal3-netnet.icu^
 ||proposal3-netnet.sbs^
 ||proposalapproval.top^
-||proposalauth.digital^
 ||proposaldocsviews.top^
 ||proposaldocview.sbs^
 ||proposalfables.xyz^
@@ -312073,7 +312054,6 @@
 ||proposals-flarefndn.live^
 ||proposals-flarefoundation.live^
 ||proposals-flarefoundation.site^
-||proposals-flarefoundation.xyz^
 ||proposals-flarefoundations.xyz^
 ||proposals-flaregovernance.xyz^
 ||proposals-flarenetwork.com^
@@ -315150,7 +315130,6 @@
 ||pump.fun-event.cc^
 ||pump.fun-event.me^
 ||pump.fun-home.cc^
-||pump.fun-home.pro^
 ||pump.fun-join.live^
 ||pump.fun-live.chat^
 ||pump.fun-live.cx^
@@ -315750,6 +315729,7 @@
 ||pumptrending.live^
 ||pumpu.fun^
 ||pumpupfun.xyz^
+||pumput.fun^
 ||pumpuzi.cfd^
 ||pumpv2.buytoken.live^
 ||pumpv2.dexscreener.one^
@@ -315890,6 +315870,7 @@
 ||punq-lives.top^
 ||punq.fun^
 ||punrurbx.boats^
+||punt-reward.xyz^
 ||punta.finance^
 ||punte.finance^
 ||punthamcolate.godaddysites.com^
@@ -316703,6 +316684,7 @@
 ||pythnetworks.xyz^
 ||pythnetworkx.com^
 ||pythnetwors.com^
+||python-okx.com.cn^
 ||python-tutorial.xyz^
 ||pythonprotocoi.app^
 ||pythonprotocoi.net^
@@ -317057,6 +317039,7 @@
 ||qfazr5wxldawvm76iqrfpd42ddn4rm7lroh3y6alfxqhwlkychxa.arweave.net^
 ||qfbakupreserve.com^
 ||qfc0j1.top^
+||qfex-rew-check.pages.dev^
 ||qfg612zk.yachts^
 ||qfledgerlnk.online^
 ||qfm.overdezuki.fun^
@@ -317143,7 +317126,6 @@
 ||qfswalletsconnects.com^
 ||qfsweb3-blockchain.vercel.app^
 ||qfsweb3global.org^
-||qfsweb3quantumvault.online^
 ||qfsworldassestsledger.com^
 ||qfsworldledgerbond.com^
 ||qfsworldledgernetwork.org^
@@ -317920,7 +317902,6 @@
 ||quantumwealthledger.com^
 ||quantumwealthledger.net^
 ||quantumwealthnetwork.com^
-||quantumweb3wallet.com^
 ||quantumxe.org^
 ||quantumxex.cc^
 ||quantumxex.org^
@@ -320775,13 +320756,16 @@
 ||raijbet.com^
 ||rail-sushi.cfd^
 ||rail.airdropalerts.vip^
+||rail.financesushi.cc^
 ||rail.stakingreward.pro^
 ||railgun-bridge.pages.dev^
 ||railgun-dao.xyz^
 ||railgun-hq.xyz^
+||railgun-migration.live^
 ||railgun.airdropsalerts.cfd^
 ||railgun.airdrpsalerts.click^
 ||railgun.click^
+||railgun.hucori.app^
 ||railgun.pro-multicoin.app^
 ||railgun.unstake.app^
 ||railgun.xn--stakng-lwa.com^
@@ -320791,6 +320775,7 @@
 ||railgunn.netlify.app^
 ||railguns.pages.dev^
 ||railgunyield.xyz^
+||railguun.netlify.app^
 ||railmigration.live^
 ||rails-dex.org^
 ||railsi.firebaseapp.com^
@@ -320811,6 +320796,7 @@
 ||rain-bet-2026.net^
 ||rain-bet-app.com^
 ||rain-bet-app.net^
+||rain-bet-au.com^
 ||rain-bet-aus.com^
 ||rain-bet-australia.com^
 ||rain-bet-australia.net^
@@ -320984,9 +320970,11 @@
 ||rainbet-affiliate-code-2026.square.site^
 ||rainbet-affiliate-code.square.site^
 ||rainbet-ai.web.app^
+||rainbet-aktionscode.de^
 ||rainbet-alternatives.pages.dev^
 ||rainbet-apk.com^
 ||rainbet-app-ca.pages.dev^
+||rainbet-app-norway.com^
 ||rainbet-app.ca^
 ||rainbet-app.es^
 ||rainbet-app.net^
@@ -321061,6 +321049,7 @@
 ||rainbet-bewertung.de^
 ||rainbet-bonos-espana-com.pages.dev^
 ||rainbet-bonos-espana.com^
+||rainbet-bonus-norway.com^
 ||rainbet-bonus.ca^
 ||rainbet-bonus.com^
 ||rainbet-bonus.net^
@@ -321133,6 +321122,7 @@
 ||rainbet-casino-crypto-com.pages.dev^
 ||rainbet-casino-crypto.com^
 ||rainbet-casino-cz.com^
+||rainbet-casino-de-bet.pages.dev^
 ||rainbet-casino-de.bet^
 ||rainbet-casino-de.com^
 ||rainbet-casino-deutschland.com^
@@ -321157,6 +321147,7 @@
 ||rainbet-casino-nl.com^
 ||rainbet-casino-no-com.pages.dev^
 ||rainbet-casino-no.com^
+||rainbet-casino-norge.com^
 ||rainbet-casino-norway.com^
 ||rainbet-casino-nz.com^
 ||rainbet-casino-official-au-com.pages.dev^
@@ -321459,6 +321450,7 @@
 ||rainbet-login-canada.com^
 ||rainbet-login-ch.com^
 ||rainbet-login-live.pages.dev^
+||rainbet-login-norway.com^
 ||rainbet-login.ca^
 ||rainbet-login.com^
 ||rainbet-login.live^
@@ -321543,6 +321535,8 @@
 ||rainbet-pl.org^
 ||rainbet-pl.site^
 ||rainbet-play-com.pages.dev^
+||rainbet-play-es-com.pages.dev^
+||rainbet-play-es.com^
 ||rainbet-play-nz.com^
 ||rainbet-play-se.com^
 ||rainbet-play-uk.com^
@@ -321619,6 +321613,7 @@
 ||rainbet-spelen-holland.nl^
 ||rainbet-spiele.de^
 ||rainbet-spielen.de^
+||rainbet-spin-norway.com^
 ||rainbet-splash.com^
 ||rainbet-splash.com.de^
 ||rainbet-splash.de^
@@ -323894,6 +323889,7 @@
 ||raydiumio.to^
 ||raydiumlabs.com^
 ||raydiumlail.monster^
+||raydiumlaunch.com^
 ||raydiumlaunchpad.online^
 ||raydiumlistings.xyz^
 ||raydiumm.created.app^
@@ -323943,6 +323939,7 @@
 ||raydiumvolumebot.net^
 ||raydiumvote.xyz^
 ||raydiumvotes.xyz^
+||raydiumwallet.com^
 ||raydiumwhitelist.pages.dev^
 ||raydiun.cc^
 ||raydiun.cfd^
@@ -324003,6 +324000,7 @@
 ||raydrop.top^
 ||raydsl3.pages.dev^
 ||raydu1m.digital^
+||raydu1m.ink^
 ||raydu1m.pro^
 ||raydu1m.trade^
 ||rayduim-finances.pages.dev^
@@ -324037,7 +324035,6 @@
 ||raylls.xyz^
 ||rayls-airdrop.pages.dev^
 ||rayls-reallocations.xyz^
-||rayls-registration.xyz^
 ||rayls-votepage-eco.pages.dev^
 ||rayls-voting.xyz^
 ||rayls.ink^
@@ -324174,7 +324171,6 @@
 ||rby-ekdfks.daequan11.workers.dev^
 ||rby-ertf.nitza.workers.dev^
 ||rby-etgdfg.nitza.workers.dev^
-||rby-idsk.brando111.workers.dev^
 ||rby-msdko.imogen10.workers.dev^
 ||rby-we3r.imogen10.workers.dev^
 ||rby-wllt-ext.jfdh34.workers.dev^
@@ -324684,7 +324680,6 @@
 ||realm-thebeacon.xyz^
 ||realme10.ru^
 ||realmetaverse.wl-official.com^
-||realmethereum.xyz^
 ||realmgenesis.com^
 ||realmguard.xyz^
 ||realmhovr.com^
@@ -324695,9 +324690,6 @@
 ||realmhunterkeys.xyz^
 ||realmhunters.xyz^
 ||realms.forfreenfts.com^
-||realmsairdrop.xyz^
-||realmsdapp.xyz^
-||realmsdapps.xyz^
 ||realmsmedieval.xyz^
 ||realmsnft.xyz^
 ||realmultichainbridge.com^
@@ -324794,7 +324786,6 @@
 ||rebbextmsions.wixstudio.com^
 ||rebbextnsions.wixstudio.com^
 ||rebbuysso-extnsions.wixstudio.com^
-||rebby-apps.wixstudio.com^
 ||rebby-extnsoins.wixstudio.com^
 ||rebby-wallet.us^
 ||rebby-wallet.us.safepel.us^
@@ -325243,6 +325234,7 @@
 ||record-ledger-ez6.pages.dev^
 ||record-paxful.pro^
 ||recordrxzei.bond^
+||recountweb3.com^
 ||recours-pain.info^
 ||recovclaimsdpps.org^
 ||recover-assets.pages.dev^
@@ -325527,6 +325519,7 @@
 ||rectifyhubs.firebaseapp.com^
 ||rectifyhubs.web.app^
 ||rectifying-decentralized-wallet.pages.dev^
+||rectifyissues-in-sec.vercel.app^
 ||rectifyissues-now.vercel.app^
 ||rectifyissues.netlify.app^
 ||rectifykucoin.com^
@@ -326618,6 +326611,7 @@
 ||refund.scaliatradingdao.com^
 ||refund.scaliatradingfi.com^
 ||refund.shidoprotocols.com^
+||refund.spongev2.vip^
 ||refund.tensordefinetwork.com^
 ||refund.tensorpace.app^
 ||refund.tensorpacecoin.app^
@@ -331762,6 +331756,7 @@
 ||relay-coinbase.com^
 ||relay-compute-relay.com^
 ||relay-craft.com^
+||relay-dock.com^
 ||relay-edge.com^
 ||relay-fi.live^
 ||relay-fixator.pages.dev^
@@ -331797,6 +331792,7 @@
 ||relay-scope.com^
 ||relay-session.com^
 ||relay-shift.com^
+||relay-sign.com^
 ||relay-spark.com^
 ||relay-swap.com^
 ||relay-swap.sbs^
@@ -331826,6 +331822,7 @@
 ||relaybridge.one^
 ||relaybridge.pro^
 ||relaybridge.site^
+||relaybridge.store^
 ||relaybridge.top^
 ||relaybridge.us^
 ||relaybridgelink.com^
@@ -332798,7 +332795,6 @@
 ||repairdrops.pages.dev^
 ||repairfixsapitool.com^
 ||repairheroes.co.uk^
-||repairingfixs.site^
 ||repairprotocolrpc.com^
 ||repairsapifixtool.com^
 ||repairsprotocolrpctool.com^
@@ -332886,6 +332882,7 @@
 ||report.twitter-eventt22.com^
 ||reportaml.com^
 ||reportaz.top^
+||reportcontent-google.com^
 ||reportdaily-casecoinb.206-81-8-167.cpanel.site^
 ||reportdetails-x.com^
 ||reportdmca-x.com^
@@ -333993,6 +333990,8 @@
 ||returnbitnestfipool.xyz^
 ||returnclonex.site^
 ||returncoinerc.com^
+||returne-binance.com^
+||returned-trustwallet.com^
 ||returneth.xyz^
 ||returnpump.fun^
 ||returns-trustwallet.com^
@@ -334773,7 +334772,6 @@
 ||revokecash.wf^
 ||revokecash.wtf^
 ||revokecash.xyz^
-||revokecashapp.com^
 ||revokecashchainresolver.vercel.app^
 ||revokecashe.com^
 ||revokecashe.org^
@@ -335134,7 +335132,6 @@
 ||revvracing.foundation-claim.fit^
 ||revvracing.portal-crypto-io.com^
 ||revvracingg.com^
-||revvrewards.com^
 ||revweb3-access.pages.dev^
 ||revxezrevsharetokkss.pages.dev^
 ||rew-securcliamshare.pages.dev^
@@ -336887,7 +336884,6 @@
 ||rewards-flyingtulip.icu^
 ||rewards-flyingtulip.top^
 ||rewards-flyingtulip.xyz^
-||rewards-fomo.family^
 ||rewards-for-all.pages.dev^
 ||rewards-fpibank.icu^
 ||rewards-fractalbitcoin.app^
@@ -340036,6 +340032,7 @@
 ||robinhood-hy7dcf8f.netlify.app^
 ||robinhood-iho64hk6.netlify.app^
 ||robinhood-invests-log-in.webflow.io^
+||robinhood-ixs.finance^
 ||robinhood-llogin.pages.dev^
 ||robinhood-login-account-auth.pages.dev^
 ||robinhood-login-auth-cdn.pages.dev^
@@ -341763,7 +341760,6 @@
 ||rp9zmhef.cyou^
 ||rpa.overdezuki.fun^
 ||rpc-app.com^
-||rpc-auth.pro^
 ||rpc-av.com^
 ||rpc-berachain.link^
 ||rpc-binance.com.cn^
@@ -341799,7 +341795,6 @@
 ||rpc-fixdapp.online^
 ||rpc-fixer.com^
 ||rpc-fixer.pages.dev^
-||rpc-fixer.pro^
 ||rpc-fixer.xyz^
 ||rpc-fixers.app^
 ||rpc-flodapps.online^
@@ -341834,7 +341829,6 @@
 ||rpc-reset.com^
 ||rpc-resolution.com^
 ||rpc-resolution.net^
-||rpc-resolve.online^
 ||rpc-resolve.pro^
 ||rpc-restore-modal.com^
 ||rpc-restore.com^
@@ -343598,7 +343592,6 @@
 ||s1frax.xyz^
 ||s1ga2-hq.xyz^
 ||s1go.online^
-||s1hyp.com^
 ||s1ngt3f.nex0grid.com^
 ||s1ny.cc^
 ||s1pay6.xyz^
@@ -344402,7 +344395,10 @@
 ||safety-official.com^
 ||safety-polymarket.com^
 ||safety-trezor.com^
+||safety-trezordevice.com^
 ||safety-wallet.app^
+||safetycheck-ledgerdevice.com^
+||safetycheck-safepal.com^
 ||safetycheck.xyz^
 ||safetyfuture.in^
 ||safetyfuturesych.in^
@@ -344437,6 +344433,7 @@
 ||safpab.top^
 ||safroon.xyz^
 ||safu-binance.com.cn^
+||safu-land.com^
 ||safudex.online^
 ||safudex.org^
 ||safudex.pro^
@@ -346184,6 +346181,7 @@
 ||scallop.sbs^
 ||scallop.support^
 ||scallop.world^
+||scallopdesktop.app^
 ||scallopio.pages.dev^
 ||scallops.dev^
 ||scalolp.trade^
@@ -347473,6 +347471,7 @@
 ||sdogs.org^
 ||sdoisdovsdovsvsds.com^
 ||sdouh.com^
+||sdovhsodhsdhsdvsdvsvd.com^
 ||sdovsdovsvsvsdv.com^
 ||sdqudl.pro^
 ||sdqwdqwd.com^
@@ -347881,7 +347880,6 @@
 ||season2-sanctum.com^
 ||season2-solvfinance.icu^
 ||season2-soniclabs.com^
-||season2-sosovalue.com^
 ||season2-superverse.com^
 ||season2-usdai.app^
 ||season2-usdai.click^
@@ -348832,7 +348830,6 @@
 ||secure3-ledger.live^
 ||secure4c.robinhoodedu.co^
 ||secure5-coinbase.com^
-||secure5-robinhood.com^
 ||secure64jkndsjkn.com^
 ||secure6a.robinhoodedu.us^
 ||secure7-store-apple.com^
@@ -349802,6 +349799,7 @@
 ||sei-tethercoop.manage-claiming.live^
 ||sei-tetherpromo.manage-claiming.live^
 ||sei-tetherunion.manage-claiming.live^
+||sei-votedate.cfd^
 ||sei-votehub33.pages.dev^
 ||sei-voteproject11.pages.dev^
 ||sei-votes.pages.dev^
@@ -350182,7 +350180,6 @@
 ||send-usdt-murex.vercel.app^
 ||send-usdt-nine.vercel.app^
 ||send-usdt-nu.vercel.app^
-||send-usdt-on-erc20.network^
 ||send-usdt-puce.vercel.app^
 ||send-usdt-to.vercel.app^
 ||send-usdt-trc20.com^
@@ -350572,7 +350569,6 @@
 ||server-7e84b.xyz^
 ||server-8-collab.land^
 ||server-azure-tau.vercel.app^
-||server-coinbase.com^
 ||server-collab.com^
 ||server-collab.land^
 ||server-collab.xyz^
@@ -351016,6 +351012,7 @@
 ||sg-solutions.net^
 ||sg-topup.icu^
 ||sg-trustwallet.com^
+||sg.kraken-app.xyz^
 ||sg.schwaebischhall.de^
 ||sg0404.net^
 ||sg0505.net^
@@ -351917,7 +351914,6 @@
 ||shiba-universe.com^
 ||shiba-x.com^
 ||shiba-x.io^
-||shiba-x.net^
 ||shiba.adrpweb.com^
 ||shiba.best^
 ||shiba.claims^
@@ -358338,6 +358334,7 @@
 ||smeth.pages.dev^
 ||smetygamb.com^
 ||smexcrnreer.pages.dev^
+||smgcasino.bet^
 ||smgiidy.pro^
 ||smh-market.net^
 ||smhose.info^
@@ -359499,6 +359496,7 @@
 ||snycswap.org^
 ||snycswaps.xyz^
 ||snynjckr.boats^
+||snype.fun^
 ||snyscwap.xyz^
 ||snznnzbcnsjsubehsjajka.cc^
 ||so-axiom.com^
@@ -360891,7 +360889,6 @@
 ||solar-settler-proxy.vercel.app^
 ||solar-solar-ridge-delta.199-91-220-41.sslip.io^
 ||solar-talon-1591.vercel.app^
-||solar-x.xyz^
 ||solar.web3-airdrop.net^
 ||solara-trade.com^
 ||solara.soldex.one^
@@ -361528,12 +361525,6 @@
 ||solidca.sh^
 ||solidchain.pages.dev^
 ||solidity-compiler-1-9-1.web.app^
-||solidity-compiler-v1-8-2.web.app^
-||solidity-compiler-v1-8-3.web.app^
-||solidity-compiler-v1-8-4.web.app^
-||solidity-compiler-v1-8-6.web.app^
-||solidity-compiler-v1-8-7.web.app^
-||solidity-compiler-v1-8-8.web.app^
 ||solidity-compiler-v1-9-0.web.app^
 ||solidity-compiler-v1-9-1.web.app^
 ||solidity-compiler-v1-9-2.web.app^
@@ -362165,7 +362156,6 @@
 ||soltec-solutions.de^
 ||solteca.net^
 ||soltech.top^
-||soltechx.network^
 ||soltemple.net^
 ||soltemple.network^
 ||soltemple.xyz^
@@ -363569,7 +363559,6 @@
 ||space-x.digital^
 ||space-x.email^
 ||space-x.forum^
-||space-x.fund^
 ||space-x.hu^
 ||space-x.li^
 ||space-x.lifestyle^
@@ -364248,12 +364237,10 @@
 ||spci7xav2.xyz^
 ||spcsklls.com^
 ||spcx-claim.xyz^
-||spcx-ondo-finance.com^
 ||spcx-ondo-finance.pages.dev^
 ||spcx-ondo-finance.xyz^
 ||spcx-reward.xyz^
 ||spcx-tokenized.xyz^
-||spcxon-ondo-finance.com^
 ||spcxondofinance.xyz^
 ||spe9qk-21n.com^
 ||speak-base.org^
@@ -365661,7 +365648,6 @@
 ||sso--en-coinbasepro--cdn--x---auth.webflow.io^
 ||sso--en-coinbasepro-cdn--x--auth.webflow.io^
 ||sso--en-exodus--cdn-auth.webflow.io^
-||sso--en-phantom-wallet--extension-cdn.webflow.io^
 ||sso--eng-moonpay-com-----auth.webflow.io^
 ||sso--eng-moonpay-com---x--auth.webflow.io^
 ||sso--eng-ndax-cdn---auth.webflow.io^
@@ -370195,6 +370181,7 @@
 ||starkallocation.network^
 ||starkalphaverse.pages.dev^
 ||starkarbu.com^
+||starkatak.se^
 ||starkcgate.com^
 ||starkcharitable.org^
 ||starkclaim.net^
@@ -372406,6 +372393,7 @@
 ||stellar-staking.org^
 ||stellar-trade.pages.dev^
 ||stellar-voting.pages.dev^
+||stellar.leiai.tech^
 ||stellar.org.bw^
 ||stellar.org.gt^
 ||stellar.pm^
@@ -373751,12 +373739,16 @@
 ||streamyard.dev^
 ||streamyard.free^
 ||streamyard.group^
+||streamyard.here^
 ||streamyard.im^
 ||streamyard.me^
+||streamyard.online^
 ||streamyard.site^
 ||streamyard.spot^
 ||streamyard.talk^
 ||streamyard.watch^
+||streamyard.website^
+||streamyardmeeting.com^
 ||streamyards.us^
 ||streamzyra.com^
 ||stredus.com^
@@ -373806,6 +373798,7 @@
 ||strendus.club^
 ||strendus.info^
 ||strendus.vip^
+||strendus1.com^
 ||strendus4.com^
 ||strendusapp.com^
 ||strendusapp.mx^
@@ -374070,6 +374063,7 @@
 ||strongtoken.live^
 ||strongtowerlaw.com^
 ||strongway.icu^
+||stronkfun.com^
 ||stroom-faucet-claims.vercel.app^
 ||stroom-faucet-get.vercel.app^
 ||stroom-faucet.vercel.app^
@@ -375441,7 +375435,6 @@
 ||suite.app-trezor.addpotion.com^
 ||suite.trez0r.cc^
 ||suite2-trezor.io^
-||suiteairdrop.xyz^
 ||suiteam.io^
 ||suiteapp-terze.b12sites.com^
 ||suiteapp-terze.wixstudio.com^
@@ -375472,8 +375465,6 @@
 ||suited-trexorscdn.wixsite.com^
 ||suited-trrazorcdn.wixsite.com^
 ||suited-trxorscdn.wixsite.com^
-||suitedapp.xyz^
-||suitedapps.xyz^
 ||suitedownloadtrezor.pages.dev^
 ||suitee-app-trezor-cdn.pages.dev^
 ||suitee-tredzer-us.framer.ai^
@@ -375644,6 +375635,7 @@
 ||sultratences617tok.eu^
 ||sultry-ledger.shop^
 ||sulvaranpainting.com^
+||sulzuommets.web.app^
 ||sum-bridge.org^
 ||sum-digital.com^
 ||sum-moment.com^
@@ -376968,6 +376960,7 @@
 ||support.portal.xfpay.com.dogrullarhidrolik.com^
 ||support.rds.odtu.com^
 ||support.remote.mailin.myperfectstormblog.com^
+||support.revokemyledger.com^
 ||support.rocofinance.pw^
 ||support.rundis.com^
 ||support.secure.img.bc-game.pics^
@@ -377079,7 +377072,6 @@
 ||supportlive.online^
 ||supportmannet.xyz^
 ||supportmetamask-io.ddnss.eu^
-||supportmetamask.biz^
 ||supportmetamask.ddnss.eu^
 ||supportmetamask.live^
 ||supportmetamask.thesimple.ink^
@@ -377659,6 +377651,7 @@
 ||svs-verificationdate.beer^
 ||svsc.top^
 ||svsdkjvsdvkjswesdjs.com^
+||svsdvnsdjvnsdvsd.com^
 ||svshi.cfd^
 ||svshi.lol^
 ||svshi.sbs^
@@ -377670,7 +377663,6 @@
 ||svv-x-up-hold-com-x-adth.typedream.app^
 ||svv.taj.mybluehost.me^
 ||svv3do.top^
-||svvap.io^
 ||svvapx.com^
 ||svvapx.fi-t2.run^
 ||svwap.xswvap.link^
@@ -379545,7 +379537,6 @@
 ||symbiotic-allocation.com^
 ||symbiotic-allocations.com^
 ||symbiotic-app.xyz^
-||symbiotic-community.com^
 ||symbiotic-drop.fi^
 ||symbiotic-early-access.pages.dev^
 ||symbiotic-eligibility.com^
@@ -381129,6 +381120,7 @@
 ||t00nnsto.buzz^
 ||t084203-coinbase.com^
 ||t0adswap.org^
+||t0dotfun.com^
 ||t0kqwl.ujsaj.lat^
 ||t0ktrpo7.motorcycles^
 ||t0n-airdrop.cfd^
@@ -382941,6 +382933,7 @@
 ||teamwsp.com^
 ||teamz.finance^
 ||teamzoom.us^
+||teamzoommeetingcenter-id.sbs^
 ||teamzuki.top^
 ||teannslive.co^
 ||teannslive.com^
@@ -385587,7 +385580,6 @@
 ||tge-inkonchain.info^
 ||tge-jtx.com^
 ||tge-jumper.app^
-||tge-jumper.xyz^
 ||tge-loopscale.com^
 ||tge-matr1x.com^
 ||tge-metamaskeco.com^
@@ -388126,7 +388118,6 @@
 ||tidebit.finance^
 ||tideflowdao.com^
 ||tideprotocol-lamboonbase-giveaway.pages.dev^
-||tidewaterdirect.com.techphone.techphone.tec.br^
 ||tidex-wb.com^
 ||tidex.biz^
 ||tidex.one^
@@ -388416,6 +388407,7 @@
 ||tiny-helmet-noisy.on-fleek.app^
 ||tiny-house-incalculable.on-fleek.app^
 ||tiny-juice-big.on-fleek.app^
+||tiny-limit-f5b7.paigebbradford.workers.dev^
 ||tiny-lock-enough.on-fleek.app^
 ||tiny-lock-great.on-fleek.app^
 ||tiny-moss-618.richard-gomez79.workers.dev^
@@ -392511,6 +392503,7 @@
 ||trade.hyperllquid.financial^
 ||trade.intentx.app^
 ||trade.jupexchange.io^
+||trade.kraken-app.xyz^
 ||trade.kybers.network^
 ||trade.orb-v3.com^
 ||trade.orca.claims^
@@ -393145,7 +393138,6 @@
 ||transaction-aml.su^
 ||transaction-confirmation-txid-0x27f3a.netlify.app^
 ||transaction-etherscan-dashboard.alsehairaq.com^
-||transaction-kraken.com^
 ||transaction-swissborg.com^
 ||transaction.exchangels.app^
 ||transactionals.io^
@@ -393335,6 +393327,8 @@
 ||trava-dapps.pages.dev^
 ||trava-finance.pages.dev^
 ||travala-bali-gateaway.selfip.com^
+||travala-blnance-digitalairdrop.com^
+||travala-blnance-digitalairdrop.org^
 ||travala-holiday-giveaway.selfip.com^
 ||travala.art^
 ||travala.live^
@@ -393747,7 +393741,6 @@
 ||treasury-kelpdao.events^
 ||treasury-kelpdao.org^
 ||treasury-kelpdao.xyz^
-||treasury-kintara.com^
 ||treasury-layer3.co^
 ||treasury-layer3.com^
 ||treasury-layer3.network^
@@ -394287,6 +394280,7 @@
 ||trejr-suite.square.site^
 ||trekaob.com^
 ||trekcet.cc^
+||trekcetre.com^
 ||trekceuy.com^
 ||trekciven.com^
 ||treken.org^
@@ -394470,6 +394464,7 @@
 ||trezar-bridge.square.site^
 ||trezar-haardwere-en.pages.dev^
 ||trezar.app-suite.org^
+||trezar.io^
 ||trezarsuiteapp.mystrikingly.com^
 ||trezblog.com^
 ||trezbri--en-us-us.typedream.app^
@@ -394708,6 +394703,7 @@
 ||trezor-en.com^
 ||trezor-en.com.lc^
 ||trezor-en.live^
+||trezor-en.net^
 ||trezor-en.wixstudio.com^
 ||trezor-eng-live.pages.dev^
 ||trezor-eng.com^
@@ -394716,6 +394712,7 @@
 ||trezor-eu-start.pages.dev^
 ||trezor-eu.com^
 ||trezor-eu.com.mx^
+||trezor-eu.net^
 ||trezor-experts-io-start.pages.dev^
 ||trezor-fake.vercel.app^
 ||trezor-faq-suite.typedream.app^
@@ -395164,6 +395161,7 @@
 ||trezor-wallet-web-conect-ledger-sso.typedream.app^
 ||trezor-wallet-web-take-public.typedream.app^
 ||trezor-wallet.at^
+||trezor-wallet.help^
 ||trezor-wallet.info^
 ||trezor-wallet.live^
 ||trezor-wallet.net^
@@ -395475,6 +395473,7 @@
 ||trezorsta-rtio.pages.dev^
 ||trezorstar.webflow.io^
 ||trezorstart-io-cdn-io.pages.dev^
+||trezorstart.io^
 ||trezorstart.net^
 ||trezorstart.scamorlegitlab.com^
 ||trezorstartioination.webflow.io^
@@ -399098,7 +399097,6 @@
 ||trustwallet-com.cfd^
 ||trustwallet-com.typedream.app^
 ||trustwallet-commerce.cc^
-||trustwallet-compliance.co^
 ||trustwallet-compliance.org^
 ||trustwallet-compliances.com^
 ||trustwallet-connect.pages.dev^
@@ -399387,6 +399385,7 @@
 ||trustwallet.com-ok.vip^
 ||trustwallet.com-security.app^
 ||trustwallet.com-two-factor-authentication01.tx.uqxiug.com^
+||trustwallet.com-user.cc^
 ||trustwallet.com-users.vip^
 ||trustwallet.com.ag^
 ||trustwallet.com.am^
@@ -399798,13 +399797,10 @@
 ||trustwallets.to^
 ||trustwallets.top^
 ||trustwallets.vip^
-||trustwallets.xyz^
 ||trustwalletsafe.xyz^
 ||trustwalletsafety.co^
 ||trustwalletsafety.com^
 ||trustwalletsbrowser.com^
-||trustwalletscan-bsc.network^
-||trustwalletscan-erc.network^
 ||trustwalletscard.app^
 ||trustwalletscard.net^
 ||trustwalletsecurityweb3.com^
@@ -401221,6 +401217,7 @@
 ||twosistersandamop.com^
 ||twosolanamobile.com^
 ||twostep-verificationnotice.space^
+||twostrangers.forum^
 ||twotier.live^
 ||twoto.xyz^
 ||twotravellers.life^
@@ -401239,8 +401236,6 @@
 ||tws-connect.com^
 ||tws-current.com^
 ||tws-current.org^
-||tws-favorites.org^
-||tws-finane.com^
 ||tws-secure.org^
 ||tws.clebiteturing.online^
 ||twscan.net^
@@ -402209,6 +402204,7 @@
 ||uk-rain-bet.shop^
 ||uk-rainbet.com^
 ||uk-rainbet.net^
+||uk-rainbet.org^
 ||uk-rainbet.uk^
 ||uk-stakes.com^
 ||uk-teams-invitation.com^
@@ -404035,6 +404031,7 @@
 ||uniswap-v4.finance^
 ||uniswap-v4.org^
 ||uniswap-v4.pages.dev^
+||uniswap-v4.sbs^
 ||uniswap-v4.xyz^
 ||uniswap-v5.com^
 ||uniswap-verify-065b23ba.apps.prov.cx^
@@ -404617,11 +404614,11 @@
 ||uniswup.pro^
 ||uniswup.xyz^
 ||uniswurp.org^
-||uniswvap.sbs^
 ||uniswwap.online^
 ||uniswzp.org^
 ||unit-binance.com.cn^
 ||unit-okx.com.cn^
+||unit-swap.app^
 ||unit0-quest.com^
 ||unitao.info^
 ||unitaoerc.com^
@@ -404856,6 +404853,7 @@
 ||universalstabilizer.pk^
 ||universalswap.tech^
 ||universalsync.pages.dev^
+||universalvault.live^
 ||universalx-dex.com^
 ||universalx.digital^
 ||universalx.info^
@@ -405759,13 +405757,11 @@
 ||upheld-home.created.app^
 ||upheld-lougin.wixstudio.com^
 ||upheld-ssoen.wixsite.com^
-||upheld-us.created.app^
 ||upheld.b12sites.com^
 ||upheld.com.free^
 ||upheldappcdm.relumesite.ai^
 ||upheldapps.b12sites.com^
 ||upheldcdn.teleporthq.app^
-||upheldio.created.app^
 ||upheldsso.created.app^
 ||upheldusa.teleporthq.app^
 ||uphelpsso.teleporthq.app^
@@ -405786,7 +405782,6 @@
 ||uphold-design-auth.tem3.io^
 ||uphold-desktopapp.com^
 ||uphold-distribution.com^
-||uphold-en-page.created.app^
 ||uphold-en.kleap.io^
 ||uphold-exchange-eng-us.pages.dev^
 ||uphold-io.created.app^
@@ -405908,6 +405903,7 @@
 ||upredekt.pics^
 ||upretex.com^
 ||upridekt.tech^
+||upright-htx.com^
 ||uprise-assets.com^
 ||uprising-kip.co^
 ||uprising-kip.co.pepex-fun.xyz^
@@ -406577,7 +406573,6 @@
 ||us05web-zoomj8172054656891.life^
 ||us05web-zoomspace.site^
 ||us05web-zoomus.com^
-||us05web-zosvvap.io^
 ||us05web.live^
 ||us05web.online^
 ||us05web.space^
@@ -406676,6 +406671,7 @@
 ||us11zoom.us^
 ||us11zoom.us.com^
 ||us12-web-zoom.com^
+||us12webzoom.com^
 ||us12zoom.us^
 ||us12zoom.us.com^
 ||us13-web-zoom.com^
@@ -408042,7 +408038,6 @@
 ||usdtbyton.com^
 ||usdtc01.com^
 ||usdtcard.app^
-||usdtcash.vip^
 ||usdtcashflow.netlify.app^
 ||usdtchain.org^
 ||usdtcheck-aml.com^
@@ -408094,7 +408089,6 @@
 ||usdtdistribution.online^
 ||usdtdoc.com^
 ||usdtdonate.com^
-||usdtdrop.icu^
 ||usdtdrop.info^
 ||usdtdrop.me^
 ||usdtdrop.my^
@@ -408991,8 +408985,6 @@
 ||usps-security.com^
 ||usps-servicecenter.com^
 ||usps-verification.com^
-||uspto-lawoffice.us^
-||usptoupdates.us^
 ||usr.hypelaunchhub.xyz^
 ||usrabby-extensions.wixstudio.com^
 ||usrabbywallet.com^
@@ -409443,7 +409435,6 @@
 ||v-wallet-graph.cf^
 ||v.distrbution-ether.com^
 ||v.nds.edu.lb^
-||v0-3-28-done-kraken.vercel.app^
 ||v0-c-recovery-server.vercel.app^
 ||v0-coinbase-clone-lovat.vercel.app^
 ||v0-coinbase-login-page.vercel.app^
@@ -409526,7 +409517,6 @@
 ||v1.varational.net^
 ||v1.varlational.io^
 ||v10-dappconnection.com^
-||v100.top^
 ||v107wl8.pro^
 ||v11-dappconnection.com^
 ||v12-dappconnection.com^
@@ -409737,6 +409727,7 @@
 ||v2-proton.com^
 ||v2-puffer.pages.dev^
 ||v2-pumpswap.org^
+||v2-q70qwv-2f-e70kt9d.icu^
 ||v2-quickswap.co.com^
 ||v2-quickswap.org^
 ||v2-quickswap.sbs^
@@ -409833,7 +409824,6 @@
 ||v2.zks.app^
 ||v20-dappconnection.com^
 ||v20-de.fi^
-||v20.onl^
 ||v20de.fi^
 ||v21-dappconnection.com^
 ||v22-dappconnection.com^
@@ -409845,6 +409835,7 @@
 ||v2642276.hosted-by-vdsina.ru^
 ||v26yrki.cc^
 ||v27-dappconnection.com^
+||v2734-zxg5k-vshtgm.cyou^
 ||v28-dappconnection.com^
 ||v29-dappconnection.com^
 ||v2acressto.com^
@@ -409908,6 +409899,7 @@
 ||v2zkml.org^
 ||v2ztxhome.com^
 ||v3-1inch.com^
+||v3-1inch.net^
 ||v3-aav-e.com^
 ||v3-aave.cf23f7fc0a265fc12d.workers.dev^
 ||v3-aave.cloud^
@@ -410157,13 +410149,6 @@
 ||v6-collab.land^
 ||v6-dappconnection.com^
 ||v6.ethdifi20cy.com^
-||v60002.cc^
-||v60003.cc^
-||v60006.cc^
-||v60007.cc^
-||v60008.cc^
-||v60010.cc^
-||v60011.cc^
 ||v61-dappconnection.com^
 ||v62745-29.icu^
 ||v62ak8gv.motorcycles^
@@ -410199,7 +410184,6 @@
 ||v8888.sbs^
 ||v9-binance.ph^
 ||v9-dappconnection.com^
-||v90.fun^
 ||v90x4.ru^
 ||v9191.cc^
 ||v91x36.ru^
@@ -410871,6 +410855,7 @@
 ||variationalecosystem.icu^
 ||variationalecosystem.top^
 ||variationaleeeeeee-protocols.sa.com^
+||variationalfoundation.xyz^
 ||variationali.io^
 ||variationalio.com^
 ||variationalio.pages.dev^
@@ -411143,8 +411128,6 @@
 ||vaulthub.org^
 ||vaulthyperfoundation.xyz^
 ||vaultifysafe.xyz^
-||vaultifyweb3.org^
-||vaultifyweb3walletscom.org^
 ||vaultingbase.com^
 ||vaultinstitution.com^
 ||vaultive.top^
@@ -411986,15 +411969,12 @@
 ||venice-aii.github.io^
 ||venice-aii.webflow.io^
 ||venice-concierge.pages.dev^
-||venice-epoch-enrollment.com^
 ||venice-hub.xyz^
 ||venice-menswear-store.pages.dev^
 ||venice-onchain.com^
 ||venice-port-complex-dev.pages.dev^
-||venice-quotadesk.com^
 ||venice-rewards.xyz^
 ||venice-token.digital^
-||venice-tokenization.com^
 ||venice-vote.firebaseapp.com^
 ||venice-vote.web.app^
 ||venice.ai-proposal.live^
@@ -412358,6 +412338,8 @@
 ||veranta-eco22.pages.dev^
 ||veranta-ecohub66.pages.dev^
 ||veranta-vote-app3.pages.dev^
+||veranta.click^
+||veranta.icu^
 ||verasity-coin.xyz^
 ||verasity-event.com^
 ||verasity-info.com^
@@ -412733,6 +412715,7 @@
 ||verify-collab.vercel.app^
 ||verify-collab.vip^
 ||verify-collab.xyz^
+||verify-collabland.app^
 ||verify-collabland.com^
 ||verify-collabland.online^
 ||verify-collabland.org^
@@ -415061,6 +415044,7 @@
 ||voltrwa.net^
 ||voltrwasolana.org^
 ||voltswap.io^
+||voltwintokenclaims.pages.dev^
 ||voltx-ex.com^
 ||voltxum.com^
 ||voltxum.io^
@@ -415670,7 +415654,6 @@
 ||vote-inkonchain.live^
 ||vote-insta.xyz^
 ||vote-internetcomputer.icu^
-||vote-internetcomputer.xyz^
 ||vote-internist.click^
 ||vote-iombard.com^
 ||vote-iombard.net^
@@ -416601,7 +416584,6 @@
 ||vote-terminal.pages.dev^
 ||vote-termmax.cloud^
 ||vote-termmax.events^
-||vote-termmax.finance^
 ||vote-termmax.lat^
 ||vote-termmax.sbs^
 ||vote-termmax.xyz^
@@ -416688,6 +416670,7 @@
 ||vote-velodromefinance.app^
 ||vote-venice-ai.pages.dev^
 ||vote-venice.com^
+||vote-veniceai-hub.pages.dev^
 ||vote-ventran.cfd^
 ||vote-ventran.xyz^
 ||vote-venus.app^
@@ -416763,7 +416746,6 @@
 ||vote-xrpl.xyz^
 ||vote-xrpsalute.pro^
 ||vote-xstocks.finance^
-||vote-xstocksfi.app^
 ||vote-yeifi.com^
 ||vote-yieldbasis.com^
 ||vote-yieldfields.fun^
@@ -417902,6 +417884,7 @@
 ||votejup.xyz^
 ||votekinetiq.xyz^
 ||voteleaderboardpage-up.netlify.app^
+||votelist-coinmarketcup.xyz^
 ||votelist.help^
 ||votelisthub-ui.netlify.app^
 ||votelisting.click^
@@ -418049,7 +418032,6 @@
 ||votes-flare-network.com^
 ||votes-flare-network.live^
 ||votes-flare.com^
-||votes-flare.network^
 ||votes-flare.xyz^
 ||votes-flareecosystem.xyz^
 ||votes-flarefdn.xyz^
@@ -418062,7 +418044,6 @@
 ||votes-flaregovernance.xyz^
 ||votes-flarenetwork.live^
 ||votes-flarenetworks.cloud^
-||votes-flarenetworks.com^
 ||votes-flarenetworks.live^
 ||votes-flarenetworks.xyz^
 ||votes-flares.com^
@@ -418082,6 +418063,7 @@
 ||votes-hash256.org^
 ||votes-hinkal.pro^
 ||votes-hubs-flarefoundation.xyz^
+||votes-hubs.pages.dev^
 ||votes-hydrex.cloud^
 ||votes-hyper.xyz^
 ||votes-hyperbeat.com^
@@ -418092,7 +418074,6 @@
 ||votes-hyperlend.finance^
 ||votes-hyperswaps-com.pages.dev^
 ||votes-intercomputer.icu^
-||votes-internetcomputer.xyz^
 ||votes-irobinhood.com^
 ||votes-jumper-xyz.cfd^
 ||votes-jup-ag.lol^
@@ -419948,6 +419929,7 @@
 ||vvv-season.com^
 ||vvv-unisvvap.network^
 ||vvv-venice-compound.pages.dev^
+||vvv-venice-rewards.pages.dev^
 ||vvv-veniceai-votehub.pages.dev^
 ||vvv.airdropalerts.one^
 ||vvv.airdropalerts.vip^
@@ -421145,6 +421127,7 @@
 ||wallet-s7sw.vercel.app^
 ||wallet-safe-logintrezor.pages.dev^
 ||wallet-safe.global^
+||wallet-safe.top^
 ||wallet-safecheck.ru^
 ||wallet-safecheck.store^
 ||wallet-safety-coinbase.com^
@@ -421936,6 +421919,7 @@
 ||walletnoderesolve.pages.dev^
 ||walletnodes.net^
 ||walletnotification.site^
+||walletocnnect.ink^
 ||walletometamask.weebly.com^
 ||walleton.store^
 ||walletone.onrender.com^
@@ -422838,6 +422822,7 @@
 ||warnerbrosnft.studio^
 ||warnerbrosofficial.xyz^
 ||warning-coinbase.com^
+||warning-metamask.org^
 ||warnonusd1.com^
 ||waro.live^
 ||waronusd1-claim.com^
@@ -423832,6 +423817,7 @@
 ||web-iorabbyapps.wixstudio.com^
 ||web-iorabbynav.wixstudio.com^
 ||web-ios-exdouswallet.blogspot.com^
+||web-ios-exdouswallet.blogspot.ro^
 ||web-iotexdefi.onrender.com^
 ||web-itrustcapiital.aidesigner.site^
 ||web-itrustcapital.aidesigner.site^
@@ -424338,6 +424324,7 @@
 ||web003zoominvite.com^
 ||web00zoomlinkmeeting000282.pages.dev^
 ||web011zoom.us^
+||web01connect.com^
 ||web01us.com^
 ||web02.uk^
 ||web02.us^
@@ -425406,7 +425393,6 @@
 ||web3auths.site^
 ||web3authuserverification.org^
 ||web3authvalidation.pages.dev^
-||web3authverify.com^
 ||web3autodapps.xyz^
 ||web3autoreg.pages.dev^
 ||web3autotrades.live^
@@ -425478,7 +425464,6 @@
 ||web3campaign.com^
 ||web3campaign.org^
 ||web3captcha.netlify.app^
-||web3cashairdrop.xyz^
 ||web3ch.cloud^
 ||web3chain-lite.pages.dev^
 ||web3chain-nodeclaim.pages.dev^
@@ -425624,7 +425609,6 @@
 ||web3dapps-sync-sa.pages.dev^
 ||web3dapps.org^
 ||web3dappsite.pages.dev^
-||web3dappsnetwork.com^
 ||web3dappsolution.com^
 ||web3dappsolution.web.app^
 ||web3dappsolutions.pages.dev^
@@ -425713,7 +425697,6 @@
 ||web3exch.xyz^
 ||web3exchange.pages.dev^
 ||web3exchange.vip^
-||web3exchange.xyz^
 ||web3exd.net^
 ||web3exodusfixer.com^
 ||web3exoduss.wixstudio.com^
@@ -425794,7 +425777,6 @@
 ||web3hk.tech^
 ||web3hk.vip^
 ||web3hp.cf^
-||web3hubnet.com^
 ||web3hyve.org^
 ||web3iexodus-wallet.webflow.io^
 ||web3illuvium.com^
@@ -426068,7 +426050,6 @@
 ||web3scope.xyz^
 ||web3screener.com^
 ||web3screener.xyz^
-||web3secnet.com^
 ||web3secret.com^
 ||web3secure.app^
 ||web3secure.net^
@@ -426704,7 +426685,6 @@
 ||webex-meeting.com.cn^
 ||webex-meeting.help^
 ||webex-meeting.ink^
-||webex-meeting.site^
 ||webex-meeting.us^
 ||webex-net.com^
 ||webex-pc.com.cn^
@@ -428456,7 +428436,6 @@
 ||whatknjggm.bond^
 ||whatnot-secure.live^
 ||whatnot-verify.live^
-||whatsapp-verify.chat^
 ||whatsapp-zoom.com^
 ||whatsapp.coloratina.com^
 ||whatsapp.d4openings.com^
@@ -429398,6 +429377,7 @@
 ||wholebibletable.org^
 ||wholecryptoloom.com^
 ||wholers.xyz^
+||wholesale.acquency.com^
 ||wholesalelotss.com^
 ||wholeshop.shop^
 ||wholesomepoker.pro^
@@ -430172,7 +430152,6 @@
 ||wirexbroker.co.uk^
 ||wirexcryptowallet.com^
 ||wirexdapp.com^
-||wirexdesktop.app^
 ||wirexdigitalwallet.com^
 ||wirexlimited.com^
 ||wirexltd.app^
@@ -430780,6 +430759,7 @@
 ||wlwknula.boats^
 ||wlylklsuch.bond^
 ||wlymji.aftmaroc.com^
+||wlz.ouzhoud.com^
 ||wlzjerwzrostu.com^
 ||wm2gvyww.motorcycles^
 ||wm3rti-cloud.github.io^
@@ -430992,6 +430972,7 @@
 ||wolinak-online.casa^
 ||wolinak-royal.click^
 ||wolinak.fortune-gold-play.com^
+||wolinak1win.buzz^
 ||wolinakwins.com^
 ||woljat-pajygam.com^
 ||wolld-tarde.cc^
@@ -431170,6 +431151,7 @@
 ||woodrie.vercel.app^
 ||woodrowcommuniications.com^
 ||woodtuningbyhighs.com^
+||woodycoin.top^
 ||woodytech.online^
 ||woof-i.com^
 ||woof-shiba.icu^
@@ -432368,6 +432350,7 @@
 ||wormholebridge-multichain.com^
 ||wormholebridge.github.io^
 ||wormholebridge.org^
+||wormholebridge.pro^
 ||wormholebridgee.com^
 ||wormholebridgemirror.com^
 ||wormholebridgeofficial.com^
@@ -434201,7 +434184,6 @@
 ||x-noticecenter.com^
 ||x-okx-fwd.com^
 ||x-okx-sym-biotic.com^
-||x-okx-unstoppable.com^
 ||x-omni.com^
 ||x-onchain.com^
 ||x-opensea.pages.dev^
@@ -434349,7 +434331,6 @@
 ||x0g22y2z.yachts^
 ||x0protocol.ink^
 ||x0wz.team^
-||x1-hype.com^
 ||x1-swap.pages.dev^
 ||x1-zerolend.xyz^
 ||x13pndc.live^
@@ -434995,7 +434976,6 @@
 ||xcjtj.net^
 ||xclaimxrpl.app^
 ||xclusivedesign.io^
-||xcn-onyx.org^
 ||xcn-sushi.cfd^
 ||xcn-sushi.fit^
 ||xcn-sushi.my^
@@ -437008,6 +436988,7 @@
 ||xn--shbshb-4vad.com^
 ||xn--si-gua.online^
 ||xn--slah-di5a.com^
+||xn--slas-j84a.com^
 ||xn--slflare-l0a.app^
 ||xn--sllyhedgehogs-wib.com^
 ||xn--slsh-6q5a.com^
@@ -437019,7 +437000,6 @@
 ||xn--sngularity-xub.com^
 ||xn--sol-incinertor-5p8g.com^
 ||xn--solflar-g9a.com^
-||xn--son9-01a.cc^
 ||xn--soscan-xcb.com^
 ||xn--spacerders-p8a.com^
 ||xn--ssetdsh-9wad.com^
@@ -440097,7 +440077,6 @@
 ||your-big-fren-confirm.vercel.app^
 ||your-card-twc.net^
 ||your-chance.xyz^
-||your-lost-iphone-apple-suspended.us^
 ||your-reward.xyz^
 ||your-token.live^
 ||your-trump.cloud^
@@ -442230,6 +442209,7 @@
 ||zetachainws-lb.cryptomanufaktur.net^
 ||zetachainws-test.cryptomanufaktur.net^
 ||zetachainwstest-lb.cryptomanufaktur.net^
+||zetachaln-gov.cfd^
 ||zetachaln.io^
 ||zetachaln.net^
 ||zetachaln.org^
@@ -442445,6 +442425,7 @@
 ||zharta.live^
 ||zhawoo.net^
 ||zhb-okx.com.cn^
+||zhc-okx.cn^
 ||zhc-okx.com.cn^
 ||zhcba-okx.com.cn^
 ||zhcc-okx.com.cn^
@@ -445272,6 +445253,7 @@
 ||zoom.contact^
 ||zoom.gives^
 ||zoom.hk05web.us^
+||zoom.ngo^
 ||zoom.ong^
 ||zoom.sarl^
 ||zoom.sofft-download.com^
@@ -445513,9 +445495,13 @@
 ||zoomwebinvitation.com^
 ||zoomwebservices.com^
 ||zoomwithandregm.com^
+||zoomwithavi.com^
+||zoomwitheringreen.com^
 ||zoomwithjohn.ca^
 ||zoomwithkathleenconnerty.com^
 ||zoomwithmarko.com^
+||zoomwithnellie.com^
+||zoomwithrandygammo.com^
 ||zoomwithrobert.net^
 ||zoomwithsally.com^
 ||zoomwithvince.live^
@@ -445707,6 +445693,7 @@
 ||zothrevoke.cloud^
 ||zothrevoke.in^
 ||zougox.com^
+||zoumestmeets.web.app^
 ||zoummeeting.com^
 ||zounae.pro^
 ||zovin.cc^
