@@ -1,7 +1,7 @@
 [Adblock Plus]
 ! Title: Krypto-Scam (MetaMask + ScamSniffer)
-! Updated: 2026-12-29 15:25 UTC
-! Entries: 442924
+! Updated: 2026-12-30 14:41 UTC
+! Entries: 442952
 ! Sources: MetaMask eth-phishing-detect (DBAD), ScamSniffer scam-database (GPL-3.0)
 ||0-73-fr-66.vercel.app^
 ||0-chain.com^
@@ -6547,6 +6547,7 @@
 ||1wtughu6n8qcp06.biz^
 ||1wvvroninwallet.top^
 ||1wxf8d0h.motorcycles^
+||1x-dae.pages.dev^
 ||1x-foundation.com^
 ||1x-zerolend.xyz^
 ||1x7lfim.pro^
@@ -60105,6 +60106,7 @@
 ||avanlaunch.app^
 ||avano.finance^
 ||avansol.top^
+||avant-pratacol.com^
 ||avant-protocol.com^
 ||avantarte.app^
 ||avantarte.cam^
@@ -67781,6 +67783,7 @@
 ||bep20check.org^
 ||bep20com.netlify.app^
 ||bep20live.vercel.app^
+||bep20report.online^
 ||bep20shop.netlify.app^
 ||bep20swap.live^
 ||bep20test.info^
@@ -93243,6 +93246,7 @@
 ||checkerberachain.click^
 ||checkerberachain.xyz^
 ||checkerbuildlinea.xyz^
+||checkerc.com^
 ||checkerc.io^
 ||checkerdisponibleairdropnowsecureacess.iplanned.shop^
 ||checkerdrop.infinityfreeapp.com^
@@ -143923,6 +143927,7 @@
 ||dock-wallet.com^
 ||dock-wave.com^
 ||dock-web3.com^
+||dock-works.com^
 ||docket-payable-blockfi.com^
 ||docket-payout-blockfi.com^
 ||docket-payouts-blockfi.com^
@@ -145431,6 +145436,7 @@
 ||donlodi-jadie.live^
 ||donminers.com^
 ||donn-invt.us^
+||donneandgo.com^
 ||donnfts-airclaim.online^
 ||dono-sol.com^
 ||donotclicknft.netlify.app^
@@ -168697,6 +168703,7 @@
 ||fasset.non-linear.studio^
 ||fasset.us^
 ||fassetcard.live^
+||fassetcard.one^
 ||fassets-au.cc^
 ||fassets-oracle-daemon.com^
 ||fassets-portal.pages.dev^
@@ -169744,6 +169751,7 @@
 ||fethub.xyz^
 ||fetlabs.pro^
 ||fetlabs.xyz^
+||fetlo.net^
 ||fetonex.com^
 ||fetorex.com^
 ||fetpool.com^
@@ -187351,6 +187359,7 @@
 ||go-pulse.app^
 ||go-pulse.pages.dev^
 ||go-pulseinc.vercel.app^
+||go-pump.top^
 ||go-pyth.network^
 ||go-qna3.com^
 ||go-radiantcapital.com^
@@ -193585,6 +193594,7 @@
 ||hashhai.net^
 ||hashhai.xyz^
 ||hashharvest.vip^
+||hashi.digital^
 ||hashi.pro^
 ||hashkele.com^
 ||hashkey.beer^
@@ -194196,6 +194206,7 @@
 ||hefew.com^
 ||hefly.shop^
 ||heftyhares.com^
+||hefvig.com^
 ||hegecoin.lol^
 ||hegecoinsol.com^
 ||hegecoinsol.xyz^
@@ -205649,6 +205660,7 @@
 ||investorplacetoken.com^
 ||investors-ftx.com^
 ||investors0bserver.com^
+||investorsdistributionform.com^
 ||investostake.app^
 ||investpromoxrpl.info^
 ||investsvoyager.com^
@@ -207289,6 +207301,7 @@
 ||issuewalletrectification.org^
 ||issuezoom.com^
 ||issusol.pages.dev^
+||ist-aizon-972.com^
 ||istake-defietherfi.top^
 ||istake-ether.fi^
 ||istake-etherfi.top^
@@ -231079,6 +231092,7 @@
 ||loksrare.io^
 ||lol-bcr.pages.dev^
 ||lol-emr.pages.dev^
+||lol-post-poz.com^
 ||lol-psi-one.vercel.app^
 ||lol-two-eta.vercel.app^
 ||lol.airdrophere.com^
@@ -270123,6 +270137,7 @@
 ||nexus-chain.net^
 ||nexus-chains.com^
 ||nexus-escrow.net^
+||nexus-escrow.org^
 ||nexus-escrows.com^
 ||nexus-escrows.net^
 ||nexus-escrows.org^
@@ -295217,6 +295232,7 @@
 ||petaswap.demo.dapprex.com^
 ||petaversenetwork.cloud^
 ||petchicletepetshop.com.br^
+||peter-bit-man.com^
 ||peter-gemini.top^
 ||peterkinshipping.com^
 ||peterpeterpumpkin.lol^
@@ -300023,6 +300039,7 @@
 ||pol-datevote.cfd^
 ||pol-eligibility.xyz^
 ||pol-honey.com^
+||pol-kiu-yhu.com^
 ||pol-mat.pages.dev^
 ||pol.ahyxi.club^
 ||pol.airdropalerts.one^
@@ -317465,6 +317482,7 @@
 ||quintledger.com^
 ||quip-network.live^
 ||quip-network.xyz^
+||quipchain.xyz^
 ||quipuswap.finance^
 ||quipuswap.io^
 ||quiqswap.github.io^
@@ -337031,6 +337049,7 @@
 ||rippleceo.info^
 ||rippleclaim.org^
 ||ripplecommunity.net^
+||rippledesk.net^
 ||rippledigipal.pages.dev^
 ||rippledouble-promo.net^
 ||rippledren.com^
@@ -342794,6 +342813,7 @@
 ||samildana.com^
 ||samional.com^
 ||samirdeairtm.com^
+||samm-com.store^
 ||sammy.pizza^
 ||sammyarriagga.xyz^
 ||sammygeemints082.github.io^
@@ -377776,6 +377796,7 @@
 ||synchronizer-panel.com^
 ||synchronizer-panel.net^
 ||synchronizerdapp.pages.dev^
+||synchronizerdapp.web.app^
 ||synchronizerfix.pages.dev^
 ||synchronizerfixapp.pages.dev^
 ||synchronizernodefix.pages.dev^
@@ -413206,6 +413227,7 @@
 ||vote-seedify.net^
 ||vote-seeker.xyz^
 ||vote-sei-hub2.pages.dev^
+||vote-sei-timeline.cfd^
 ||vote-sei.com^
 ||vote-sei.net^
 ||vote-sei.xyz^
@@ -431906,6 +431928,7 @@
 ||xenosolana.com^
 ||xenoswap.com^
 ||xenoswap.org^
+||xenro.online^
 ||xentamin.com^
 ||xenturbo-connect.com^
 ||xeodusx.com^
@@ -434109,6 +434132,7 @@
 ||xpwrx.typee.top^
 ||xpx6w4.cc^
 ||xpxce9g.cc^
+||xpxmarket.com^
 ||xpxpay.pages.dev^
 ||xpzaeth.net^
 ||xq-binance.tw.cn^
@@ -434666,6 +434690,8 @@
 ||xrplallocate.app^
 ||xrplallocate.com^
 ||xrplallocation.app^
+||xrplallocation.com^
+||xrplallocation.net^
 ||xrplarmy.info^
 ||xrplarmytoken.info^
 ||xrplatform-es.online^
@@ -439319,6 +439345,7 @@
 ||zillowverification.com^
 ||zillx.network^
 ||zilmint.com^
+||zim-dancehall.com^
 ||zimbra-mail-2015d.firebaseapp.com^
 ||zimbra-mail-2015d.web.app^
 ||zimedcode.com^
@@ -439337,6 +439364,7 @@
 ||zincmaster.com^
 ||zincuit.com^
 ||zincyo.com^
+||zinecollective.com^
 ||zinnx.com^
 ||zintech.daii.site^
 ||zintechchain.ance.site^
